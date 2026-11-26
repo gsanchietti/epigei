@@ -2,43 +2,101 @@
  {
   "id": "boletus-edulis",
   "name": "Boletus edulis",
+  "current": "",
+  "list": "2c",
   "topic": "Be",
   "common": "porcino",
   "lookalikes": [
-   "tylopilus-felleus",
-   "boletus-reticulatus",
-   "boletus-pinophilus"
+   "boletus-aestivalis",
+   "boletus-pinophilus",
+   "boletus-aereus"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=356530",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Boletus%20edulis%20AV.jpg",
-    "file": "photos/boletus-edulis.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 1.jpg",
+    "file": "photos/boletus-edulis-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/porcino/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/08/img_20170817_151050744.jpg",
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 2.jpg",
     "file": "photos/boletus-edulis-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 3.JPG",
+    "file": "photos/boletus-edulis-3.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 4.jpg",
+    "file": "photos/boletus-edulis-4.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 6.JPG",
+    "file": "photos/boletus-edulis-5.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 9.jpg",
+    "file": "photos/boletus-edulis-6.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 10.jpg",
+    "file": "photos/boletus-edulis-7.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 11.jpg",
+    "file": "photos/boletus-edulis-8.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 12.jpg",
+    "file": "photos/boletus-edulis-9.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus edulis 13.jpg",
+    "file": "photos/boletus-edulis-10.jpg"
    }
   ]
  },
  {
   "id": "boletus-aereus",
   "name": "Boletus aereus",
+  "current": "",
+  "list": "2c",
   "topic": "Be",
   "common": "porcino nero",
   "lookalikes": [
    "boletus-edulis",
-   "boletus-reticulatus",
+   "boletus-aestivalis",
    "rubroboletus-satanas"
   ],
   "aliases": [],
@@ -46,24 +104,32 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=159002",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Boletus%20aereus%20AV.jpg",
-    "file": "photos/boletus-aereus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aereus 1.jpg",
+    "file": "photos/boletus-aereus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aereus 2.jpg",
+    "file": "photos/boletus-aereus-2.jpg"
    }
   ]
  },
  {
   "id": "boletus-pinophilus",
   "name": "Boletus pinophilus",
+  "current": "",
+  "list": "2c",
   "topic": "Be",
   "common": "porcino dei pini",
   "lookalikes": [
    "boletus-edulis",
    "boletus-aereus",
-   "tylopilus-felleus"
+   "butyriboletus-regius"
   ],
   "aliases": [
    "Boletus pinicola"
@@ -72,76 +138,100 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=309751",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Boletus%20pinophilus%20AV.jpg",
-    "file": "photos/boletus-pinophilus.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 1.jpg",
+    "file": "photos/boletus-pinophilus-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/porcino-dei-pini/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/09/pinicola-e1541260675637.jpg",
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 2.jpg",
     "file": "photos/boletus-pinophilus-2.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/porcino-dei-pini/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2019/02/boletuspino.jpg",
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 3.jpg",
     "file": "photos/boletus-pinophilus-3.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 4.jpg",
+    "file": "photos/boletus-pinophilus-4.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 5.jpg",
+    "file": "photos/boletus-pinophilus-5.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus pinophilus 6.jpg",
+    "file": "photos/boletus-pinophilus-6.jpg"
    }
   ]
  },
  {
-  "id": "boletus-reticulatus",
-  "name": "Boletus reticulatus",
+  "id": "boletus-aestivalis",
+  "name": "Boletus aestivalis",
+  "current": "Boletus reticulatus",
+  "list": "2c",
   "topic": "Be",
   "common": "porcino estivo",
   "lookalikes": [
    "boletus-edulis",
-   "tylopilus-felleus",
-   "boletus-aereus"
+   "boletus-aereus",
+   "boletus-pinophilus"
   ],
-  "aliases": [
-   "Boletus aestivalis"
-  ],
+  "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=172910",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Boletus%20aestivalis%20AV.jpg",
-    "file": "photos/boletus-reticulatus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aestivalis 1.jpg",
+    "file": "photos/boletus-aestivalis-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/porcino-estivo/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/boletus_reticulatusi_mws133977.jpg",
-    "file": "photos/boletus-reticulatus-2.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aestivalis 2.jpg",
+    "file": "photos/boletus-aestivalis-2.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/porcino-estivo/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/boletus_reticulatus_a.jpg",
-    "file": "photos/boletus-reticulatus-3.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aestivalis 3.jpg",
+    "file": "photos/boletus-aestivalis-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Boletus aestivalis 4.jpg",
+    "file": "photos/boletus-aestivalis-4.jpg"
    }
   ]
  },
  {
   "id": "armillaria-mellea",
   "name": "Armillaria mellea",
+  "current": "",
+  "list": "2c",
   "topic": "Am",
   "common": "chiodino",
   "lookalikes": [
@@ -154,18 +244,40 @@
   "note": "solo dopo cottura prolungata",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=190066",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Armillaria%20mellea%20MF.jpg",
-    "file": "photos/armillaria-mellea.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Armillaria mellea 1.JPG",
+    "file": "photos/armillaria-mellea-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Armillaria mellea 2.JPG",
+    "file": "photos/armillaria-mellea-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Armillaria mellea 3.JPG",
+    "file": "photos/armillaria-mellea-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Armillaria mellea 4.jpg",
+    "file": "photos/armillaria-mellea-4.jpg"
    }
   ]
  },
  {
   "id": "amanita-caesarea",
   "name": "Amanita caesarea",
+  "current": "",
+  "list": "2c",
   "topic": "Ac",
   "common": "ovolo buono",
   "lookalikes": [
@@ -178,82 +290,65 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=208468",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20caesarea%20AV.jpg",
-    "file": "photos/amanita-caesarea.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita caesarea 1.jpg",
+    "file": "photos/amanita-caesarea-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/i-commestibili/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/09/amanita-caesarea-31-e1542116412829.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita caesarea 2.jpg",
     "file": "photos/amanita-caesarea-2.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/i-commestibili/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita_caesarea2.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita caesarea ovulo 3.JPG",
     "file": "photos/amanita-caesarea-3.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/i-commestibili/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/09/img_20170713_143246-e1536127984327.jpg",
-    "file": "photos/amanita-caesarea-4.jpg"
    }
   ]
  },
  {
   "id": "cantharellus-cibarius",
   "name": "Cantharellus cibarius",
+  "current": "",
+  "list": "2c",
   "topic": "Cc",
   "common": "finferlo, galletto",
   "lookalikes": [
    "omphalotus-olearius",
-   "cantharellus-friesii",
-   "craterellus-lutescens"
+   "hydnum-rufescens",
+   "cantharellus-lutescens"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=200345",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cantharellus%20cibarius%20MF.jpg",
-    "file": "photos/cantharellus-cibarius.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cantharellus cibarius 1.jpg",
+    "file": "photos/cantharellus-cibarius-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/galletto/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/cantarellus.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cantharellus cibarius 2.jpg",
     "file": "photos/cantharellus-cibarius-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/galletto/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/10/cb-e1541261365980.jpg",
-    "file": "photos/cantharellus-cibarius-3.jpg"
    }
   ]
  },
  {
   "id": "cantharellus-friesii",
   "name": "Cantharellus friesii",
+  "current": "",
+  "list": "",
   "topic": "Cc",
   "common": "",
   "lookalikes": [
@@ -264,20 +359,13 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=204760",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cantharellus%20friesii%20MF.jpg",
-    "file": "photos/cantharellus-friesii.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "cantharellus-pallens",
   "name": "Cantharellus pallens",
+  "current": "",
+  "list": "",
   "topic": "Cc",
   "common": "",
   "lookalikes": [
@@ -288,49 +376,35 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=327488",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cantharellus%20pallens%20AV.jpg",
-    "file": "photos/cantharellus-pallens.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "cantharellus-melanoxeros",
   "name": "Cantharellus melanoxeros",
+  "current": "",
+  "list": "",
   "topic": "Cc",
   "common": "",
   "lookalikes": [
    "cantharellus-cibarius",
    "cantharellus-pallens",
-   "craterellus-lutescens"
+   "cantharellus-lutescens"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Irene Andersson (irenea), Mushroom Observer",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:2009-09-30_Cantharellus_melanoxeros_29533_mod.jpg",
-    "license": "CC BY-SA 3.0",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2009-09-30_Cantharellus_melanoxeros_29533_mod.jpg/960px-2009-09-30_Cantharellus_melanoxeros_29533_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/cantharellus-melanoxeros.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "craterellus-cinereus",
   "name": "Craterellus cinereus",
+  "current": "",
+  "list": "",
   "topic": "Cc",
   "common": "",
   "lookalikes": [
    "craterellus-cornucopioides",
-   "craterellus-lutescens",
+   "cantharellus-lutescens",
    "cantharellus-melanoxeros"
   ],
   "aliases": [
@@ -338,58 +412,58 @@
   ],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=357303",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Craterellus%20cinereus%20MF.jpg",
-    "file": "photos/craterellus-cinereus.jpg"
-   }
-  ]
+  "photos": []
  },
  {
-  "id": "craterellus-lutescens",
-  "name": "Craterellus lutescens",
+  "id": "cantharellus-lutescens",
+  "name": "Cantharellus lutescens",
+  "current": "Craterellus lutescens",
+  "list": "2c",
   "topic": "Cc",
   "common": "finferla",
   "lookalikes": [
    "cantharellus-cibarius",
-   "craterellus-cinereus",
-   "craterellus-cornucopioides"
+   "craterellus-cornucopioides",
+   "omphalotus-olearius"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=184644",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Craterellus%20lutescens%20AV.jpg",
-    "file": "photos/craterellus-lutescens.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cantharellus lutescens 1.jpg",
+    "file": "photos/cantharellus-lutescens-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/finferla/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/10/cantharellus_lutescensgr1-e1541316930187.jpg",
-    "file": "photos/craterellus-lutescens-2.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cantharellus lutescens 2.jpg",
+    "file": "photos/cantharellus-lutescens-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cantharellus lutescens 3.jpg",
+    "file": "photos/cantharellus-lutescens-3.jpg"
    }
   ]
  },
  {
   "id": "craterellus-cornucopioides",
   "name": "Craterellus cornucopioides",
+  "current": "",
+  "list": "2c",
   "topic": "Cr",
   "common": "trombetta da morto",
   "lookalikes": [
-   "craterellus-cinereus",
-   "craterellus-lutescens",
-   "auricularia-auricula-judae"
+   "cantharellus-lutescens",
+   "auricularia-auricula-judae",
+   "morchella-conica"
   ],
   "aliases": [
    "Craterellus cornucupioides"
@@ -398,79 +472,56 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=153130",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Craterellus%20cornucopioides%20MF.jpg",
-    "file": "photos/craterellus-cornucopioides.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Craterellus cornucopioides 1.png",
+    "file": "photos/craterellus-cornucopioides-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/trombetta-dei-morti/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/craterellus-cornucopioidesx.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Craterellus cornucopioides 2.jpg",
     "file": "photos/craterellus-cornucopioides-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/trombetta-dei-morti/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/craterellus-cornucopioides.jpg",
-    "file": "photos/craterellus-cornucopioides-3.jpg"
    }
   ]
  },
  {
   "id": "hydnum-repandum",
   "name": "Hydnum repandum",
+  "current": "",
+  "list": "2c",
   "topic": "Hr",
   "common": "steccherino dorato",
   "lookalikes": [
-   "cantharellus-pallens",
-   "cantharellus-cibarius",
-   "russula-delica"
+   "hydnum-albidum",
+   "hydnum-rufescens",
+   "cantharellus-cibarius"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=225014",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Hydnum%20repandum%20MF.jpg",
-    "file": "photos/hydnum-repandum.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/steccherino/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/10/dorato1-e1540716988762.jpg",
-    "file": "photos/hydnum-repandum-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/steccherino/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/10/hydnumrepandum-e1540716931262.jpg",
-    "file": "photos/hydnum-repandum-3.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hydnum repandum 2.jpg",
+    "file": "photos/hydnum-repandum-1.jpg"
    }
   ]
  },
  {
   "id": "macrolepiota-procera",
   "name": "Macrolepiota procera",
+  "current": "",
+  "list": "2c",
   "topic": "Mp",
   "common": "mazza di tamburo",
   "lookalikes": [
    "macrolepiota-mastoidea",
-   "lepiota-clypeolaria",
+   "lepiota-cristata",
    "amanita-pantherina"
   ],
   "aliases": [],
@@ -478,35 +529,31 @@
   "note": "si consuma solo il cappello",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=287857",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Macrolepiota%20procera%20AV.jpg",
-    "file": "photos/macrolepiota-procera.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota procera 1.JPG",
+    "file": "photos/macrolepiota-procera-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/macrolepiota-procera/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/macrolepiotaprocera_a.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota procera 2.jpg",
     "file": "photos/macrolepiota-procera-2.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/macrolepiota-procera/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/macrolepiotaprocera_b-e1543311722274.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota procera 3.jpg",
     "file": "photos/macrolepiota-procera-3.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/macrolepiota-procera/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/macrolepiotaprocera_d.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota procera 4.jpg",
     "file": "photos/macrolepiota-procera-4.jpg"
    }
   ]
@@ -514,70 +561,72 @@
  {
   "id": "macrolepiota-mastoidea",
   "name": "Macrolepiota mastoidea",
+  "current": "",
+  "list": "2c",
   "topic": "Mp",
   "common": "",
   "lookalikes": [
    "macrolepiota-procera",
    "lepiota-cristata",
-   "lepiota-clypeolaria"
+   "lepiota-brunneoincarnata"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=299971",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Macrolepiota%20mastoidea%20MF.jpg",
-    "file": "photos/macrolepiota-mastoidea.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota mastoidea 1.jpg",
+    "file": "photos/macrolepiota-mastoidea-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Macrolepiota mastoidea 2.jpg",
+    "file": "photos/macrolepiota-mastoidea-2.jpg"
    }
   ]
  },
  {
   "id": "russula-cyanoxantha",
   "name": "Russula cyanoxantha",
+  "current": "",
+  "list": "2c",
   "topic": "RL",
   "common": "colombina maggiore",
   "lookalikes": [
    "russula-virescens",
    "amanita-phalloides",
-   "russula-emetica"
+   "russula-heterophylla"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=190250",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20cyanoxantha%20AV.jpg",
-    "file": "photos/russula-cyanoxantha.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula cyanoxantha 1.JPG",
+    "file": "photos/russula-cyanoxantha-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-cyanoxantha/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/12/russula_cyanoxanthamgw-01.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula cyanoxantha 2.JPG",
     "file": "photos/russula-cyanoxantha-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-cyanoxantha/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/12/russula-cyanoxantha_1.jpg",
-    "file": "photos/russula-cyanoxantha-3.jpg"
    }
   ]
  },
  {
   "id": "russula-virescens",
   "name": "Russula virescens",
+  "current": "",
+  "list": "2c",
   "topic": "RL",
   "common": "colombina verde",
   "lookalikes": [
@@ -590,24 +639,32 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=203449",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20virescens%20MF.jpg",
-    "file": "photos/russula-virescens.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula virescens 1.jpg",
+    "file": "photos/russula-virescens-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula virescens 2.png",
+    "file": "photos/russula-virescens-2.jpg"
    }
   ]
  },
  {
   "id": "russula-aurea",
   "name": "Russula aurea",
+  "current": "",
+  "list": "2c",
   "topic": "RL",
   "common": "colombina dorata",
   "lookalikes": [
-   "russula-emetica",
    "russula-luteotacta",
-   "russula-virescens"
+   "russula-virescens",
+   "amanita-caesarea"
   ],
   "aliases": [
    "Russula aurata"
@@ -616,19 +673,17 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=156423",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20aurea%20MF.jpg",
-    "file": "photos/russula-aurea.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula aurea 1.JPG",
+    "file": "photos/russula-aurea-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-aurea/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/russula_aurea-e1542190460763.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula aurea 2.jpg",
     "file": "photos/russula-aurea-2.jpg"
    }
   ]
@@ -636,11 +691,13 @@
  {
   "id": "russula-delica",
   "name": "Russula delica",
+  "current": "",
+  "list": "2c",
   "topic": "RL",
   "common": "",
   "lookalikes": [
-   "lactifluus-piperatus",
-   "russula-foetens",
+   "lactarius-piperatus",
+   "hygrophorus-penarioides",
    "hydnum-repandum"
   ],
   "aliases": [],
@@ -648,90 +705,75 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=184527",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20delica%20AV.jpg",
-    "file": "photos/russula-delica.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula delica 1.JPG",
+    "file": "photos/russula-delica-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula delica 2.JPG",
+    "file": "photos/russula-delica-2.jpg"
    }
   ]
  },
  {
   "id": "lactarius-deliciosus",
   "name": "Lactarius deliciosus",
+  "current": "",
+  "list": "2c",
   "topic": "RL",
   "common": "sanguinello",
   "lookalikes": [
-   "lactarius-deterrimus",
-   "lactarius-vinosus",
-   "paxillus-involutus"
+   "lactarius-sanguifluus",
+   "paxillus-involutus",
+   "lactarius-piperatus"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=224737",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lactarius%20deliciosus%20MF.jpg",
-    "file": "photos/lactarius-deliciosus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius deliciosus 1.jpg",
+    "file": "photos/lactarius-deliciosus-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/lactarius-deliciosus/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/lactarius-deliciosus6-e1542278856734.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius deliciosus 2.jpg",
     "file": "photos/lactarius-deliciosus-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/lactarius-deliciosus/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/lattariod1-e1542126960682.jpg",
-    "file": "photos/lactarius-deliciosus-3.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/lactarius-deliciosus/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/lactarius_deliciosus_d.jpg",
-    "file": "photos/lactarius-deliciosus-4.jpg"
    }
   ]
  },
  {
   "id": "lactarius-deterrimus",
   "name": "Lactarius deterrimus",
+  "current": "",
+  "list": "",
   "topic": "RL",
   "common": "",
   "lookalikes": [
    "lactarius-deliciosus",
    "lactarius-vinosus",
-   "lactifluus-piperatus"
+   "lactarius-piperatus"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=332881",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lactarius%20deterrimus%20MF.jpg",
-    "file": "photos/lactarius-deterrimus.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "lactarius-vinosus",
   "name": "Lactarius vinosus",
+  "current": "",
+  "list": "",
   "topic": "RL",
   "common": "",
   "lookalikes": [
@@ -742,20 +784,13 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=646478",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lactarius%20vinosus%20MF.jpg",
-    "file": "photos/lactarius-vinosus.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "leccinum-scabrum",
   "name": "Leccinum scabrum",
+  "current": "",
+  "list": "",
   "topic": "Lg",
   "common": "porcinello",
   "lookalikes": [
@@ -766,20 +801,13 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=100712",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Leccinum%20scabrum%20AV.jpg",
-    "file": "photos/leccinum-scabrum.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "leccinellum-lepidum",
   "name": "Leccinellum lepidum",
+  "current": "",
+  "list": "",
   "topic": "Lg",
   "common": "porcinello",
   "lookalikes": [
@@ -790,69 +818,89 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=486593",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Leccinellum%20lepidum%20MF.jpg",
-    "file": "photos/leccinellum-lepidum.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "suillus-granulatus",
   "name": "Suillus granulatus",
+  "current": "",
+  "list": "2c",
   "topic": "Sg",
   "common": "",
   "lookalikes": [
    "suillus-luteus",
-   "suillus-grevillei",
-   "imleria-badia"
+   "xerocomus-subtomentosus",
+   "leccinellum-crocipodium"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=291277",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Suillus%20granulatus%20AV.jpg",
-    "file": "photos/suillus-granulatus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus granulatus 1.jpg",
+    "file": "photos/suillus-granulatus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus granulatus 2.jpg",
+    "file": "photos/suillus-granulatus-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus granulatus 3.jpg",
+    "file": "photos/suillus-granulatus-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus granulatus 4.jpg",
+    "file": "photos/suillus-granulatus-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus granulatus 5.jpg",
+    "file": "photos/suillus-granulatus-5.jpg"
    }
   ]
  },
  {
   "id": "suillus-luteus",
   "name": "Suillus luteus",
+  "current": "",
+  "list": "2c",
   "topic": "Sg",
   "common": "pinarello",
   "lookalikes": [
    "suillus-granulatus",
-   "suillus-grevillei",
-   "leccinellum-lepidum"
+   "xerocomus-subtomentosus",
+   "paxillus-involutus"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=120823",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Suillus%20luteus%20MF.jpg",
-    "file": "photos/suillus-luteus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus luteus 1.jpg",
+    "file": "photos/suillus-luteus-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/pinarello/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/suillusluteus_b.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Suillus luteus 2.jpg",
     "file": "photos/suillus-luteus-2.jpg"
    }
   ]
@@ -860,6 +908,8 @@
  {
   "id": "suillus-grevillei",
   "name": "Suillus grevillei",
+  "current": "",
+  "list": "",
   "topic": "Sg",
   "common": "laricino",
   "lookalikes": [
@@ -870,20 +920,13 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=282928",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Suillus%20grevillei%20MF.jpg",
-    "file": "photos/suillus-grevillei.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "imleria-badia",
   "name": "Imleria badia",
+  "current": "",
+  "list": "",
   "topic": "Xb",
   "common": "porcino baio",
   "lookalikes": [
@@ -897,116 +940,70 @@
   ],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=550569",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Imleria%20badia%20MF.jpg",
-    "file": "photos/imleria-badia.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/baio/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/bbadium1.jpg",
-    "file": "photos/imleria-badia-2.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "marasmius-oreades",
   "name": "Marasmius oreades",
+  "current": "",
+  "list": "2c",
   "topic": "Mo",
   "common": "gambasecca",
   "lookalikes": [
    "clitocybe-dealbata",
-   "gymnopus-perforans",
-   "mycetinis-scorodonius"
+   "mycena-pura",
+   "inocybe-fastigiata"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=174712",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Marasmius%20oreades%20AV.jpg",
-    "file": "photos/marasmius-oreades.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Marasmius oreades 1.JPG",
+    "file": "photos/marasmius-oreades-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/marasmius-oreades/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/marasmius_2.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Marasmius oreades 2.jpg",
     "file": "photos/marasmius-oreades-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/marasmius-oreades/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/marasmius_oreadesmgw-01.jpg",
-    "file": "photos/marasmius-oreades-3.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/marasmius-oreades/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/marasmius_oreades_fs-05-e1541517834479.jpg",
-    "file": "photos/marasmius-oreades-4.jpg"
    }
   ]
  },
  {
   "id": "morchella-esculenta",
   "name": "Morchella esculenta",
+  "current": "",
+  "list": "2c",
   "topic": "Mg",
   "common": "spugnola",
   "lookalikes": [
    "gyromitra-esculenta",
    "ramaria-formosa",
-   "ramaria-aurea"
+   "morchella-conica"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "tossica cruda, solo ben cotta",
   "photos": [
    {
-    "author": "Matteo Lazzari",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=247978",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Morchella%20esculenta%20ML.jpg",
-    "file": "photos/morchella-esculenta.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/morchella-esculenta/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/morche1-e1541521134670.jpg",
-    "file": "photos/morchella-esculenta-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/morchella-esculenta/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/morche2.jpeg",
-    "file": "photos/morchella-esculenta-3.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Morchella esculenta 1.jpg",
+    "file": "photos/morchella-esculenta-1.jpg"
    }
   ]
  },
  {
   "id": "auricularia-auricula-judae",
   "name": "Auricularia auricula-judae",
+  "current": "",
+  "list": "2c",
   "topic": "Au",
   "common": "orecchio di Giuda",
   "lookalikes": [
@@ -1021,18 +1018,33 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=102281",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Auricularia%20auricula-judae%20MF.jpg",
-    "file": "photos/auricularia-auricula-judae.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Auricularia auricola-judae 1.JPG",
+    "file": "photos/auricularia-auricula-judae-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Auricularia auricola-judae 2.JPG",
+    "file": "photos/auricularia-auricula-judae-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Auricularia auricola-judae 3.JPG",
+    "file": "photos/auricularia-auricula-judae-3.jpg"
    }
   ]
  },
  {
   "id": "calocybe-gambosa",
   "name": "Calocybe gambosa",
+  "current": "",
+  "list": "2c",
   "topic": "Ca",
   "common": "prugnolo",
   "lookalikes": [
@@ -1047,18 +1059,47 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=293916",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Calocybe%20gambosa%20AV.jpg",
-    "file": "photos/calocybe-gambosa.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Calocybe gambosa 1.JPG",
+    "file": "photos/calocybe-gambosa-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Calocybe gambosa 2.JPG",
+    "file": "photos/calocybe-gambosa-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Calocybe gambosa 3.png",
+    "file": "photos/calocybe-gambosa-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Calocybe gambosa 4.png",
+    "file": "photos/calocybe-gambosa-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Calocybe gambosa 5.JPG",
+    "file": "photos/calocybe-gambosa-5.jpg"
    }
   ]
  },
  {
   "id": "agaricus-arvensis",
   "name": "Agaricus arvensis",
+  "current": "",
+  "list": "2c",
   "topic": "Ag",
   "common": "",
   "lookalikes": [
@@ -1071,18 +1112,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Luridiformis at English Wikipedia",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:A._arvensis_showing_cogwheel.jpg",
-    "license": "CC BY 3.0",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/A._arvensis_showing_cogwheel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "file": "photos/agaricus-arvensis.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus arvensis 1.JPG",
+    "file": "photos/agaricus-arvensis-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus arvensis 2.jpg",
+    "file": "photos/agaricus-arvensis-2.jpg"
    }
   ]
  },
  {
   "id": "agaricus-campestris",
   "name": "Agaricus campestris",
+  "current": "",
+  "list": "2c",
   "topic": "Ag",
   "common": "prataiolo",
   "lookalikes": [
@@ -1095,18 +1144,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=356498",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Agaricus%20campestris%20MF.jpg",
-    "file": "photos/agaricus-campestris.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus campestris 1.jpg",
+    "file": "photos/agaricus-campestris-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus campestris 2.jpg",
+    "file": "photos/agaricus-campestris-2.jpg"
    }
   ]
  },
  {
   "id": "agaricus-bisporus",
   "name": "Agaricus bisporus",
+  "current": "",
+  "list": "",
   "topic": "Ag",
   "common": "champignon",
   "lookalikes": [
@@ -1117,24 +1174,17 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "chris_73",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
-    "license": "CC BY-SA 3.0",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/0/01/ChampignonMushroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "file": "photos/agaricus-bisporus.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "agaricus-bitorquis",
   "name": "Agaricus bitorquis",
+  "current": "",
+  "list": "2c",
   "topic": "Ag",
   "common": "",
   "lookalikes": [
-   "agaricus-bisporus",
+   "agaricus-crocodilinus",
    "agaricus-xanthodermus",
    "agaricus-campestris"
   ],
@@ -1143,18 +1193,40 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=213898",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Agaricus%20bitorquis%20MF.jpg",
-    "file": "photos/agaricus-bitorquis.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bitorquis 1.jpg",
+    "file": "photos/agaricus-bitorquis-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bitorquis 2.jpg",
+    "file": "photos/agaricus-bitorquis-2.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bitorquis 3.jpg",
+    "file": "photos/agaricus-bitorquis-3.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bitorquis 4.jpg",
+    "file": "photos/agaricus-bitorquis-4.jpg"
    }
   ]
  },
  {
-  "id": "agaricus-macrosporus",
-  "name": "Agaricus macrosporus",
+  "id": "agaricus-crocodilinus",
+  "name": "Agaricus crocodilinus",
+  "current": "Agaricus macrosporus",
+  "list": "2c",
   "topic": "Ag",
   "common": "",
   "lookalikes": [
@@ -1162,25 +1234,73 @@
    "agaricus-xanthodermus",
    "agaricus-bresadolanus"
   ],
-  "aliases": [
-   "Agaricus crocodilinus"
-  ],
+  "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Strobilomyces",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Agaricus_macrosporus_20100930w.JPG",
-    "license": "CC BY-SA 3.0",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Agaricus_macrosporus_20100930w.JPG/960px-Agaricus_macrosporus_20100930w.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/agaricus-macrosporus.jpg"
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodilinus 1.jpg",
+    "file": "photos/agaricus-crocodilinus-1.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodilinus 2.jpg",
+    "file": "photos/agaricus-crocodilinus-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodillinus 3.jpg",
+    "file": "photos/agaricus-crocodilinus-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodillinus 4.jpg",
+    "file": "photos/agaricus-crocodilinus-4.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodillinus 5.JPG",
+    "file": "photos/agaricus-crocodilinus-5.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodillinus 6.jpg",
+    "file": "photos/agaricus-crocodilinus-6.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodillinus 7.jpg",
+    "file": "photos/agaricus-crocodilinus-7.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus crocodilinus 8.jpg",
+    "file": "photos/agaricus-crocodilinus-8.jpg"
    }
   ]
  },
  {
   "id": "agaricus-bresadolanus",
   "name": "Agaricus bresadolanus",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1193,23 +1313,31 @@
   "note": "",
   "photos": [
    {
-    "author": "Matteo Lazzari",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=315946",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Agaricus%20bresadolanus%20ML.jpg",
-    "file": "photos/agaricus-bresadolanus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bresadolanus.JPG",
+    "file": "photos/agaricus-bresadolanus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus bresadolanus 2.jpg",
+    "file": "photos/agaricus-bresadolanus-2.jpg"
    }
   ]
  },
  {
   "id": "butyriboletus-regius",
   "name": "Butyriboletus regius",
+  "current": "",
+  "list": "2c",
   "topic": "Bu",
   "common": "porcino reale",
   "lookalikes": [
    "rubroboletus-satanas",
-   "suillellus-luridus",
+   "rubroboletus-lupinus",
    "boletus-aereus"
   ],
   "aliases": [
@@ -1219,23 +1347,38 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=803323",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Butyriboletus%20regius%20MF.jpg",
-    "file": "photos/butyriboletus-regius.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Buthyriboletus regius 1.jpg",
+    "file": "photos/butyriboletus-regius-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Buthyriboletus regius 2.jpg",
+    "file": "photos/butyriboletus-regius-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Buthyriboletus regius 3.jpg",
+    "file": "photos/butyriboletus-regius-3.jpg"
    }
   ]
  },
  {
   "id": "cuphophyllus-pratensis",
   "name": "Cuphophyllus pratensis",
+  "current": "",
+  "list": "2c",
   "topic": "Cu",
   "common": "",
   "lookalikes": [
-   "hygrophorus-penarius",
-   "cantharellus-pallens",
+   "cantharellus-cibarius",
+   "hygrophorus-penarioides",
    "clitocybe-dealbata"
   ],
   "aliases": [
@@ -1245,18 +1388,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=105223",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cuphophyllus%20pratensis%20AV.jpg",
-    "file": "photos/cuphophyllus-pratensis.jpg"
+    "author": "Stefano Cavalli",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cuphophyllus pratensis 1.png",
+    "file": "photos/cuphophyllus-pratensis-1.jpg"
+   },
+   {
+    "author": "Stefano Cavalli",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cuphophyllus pratensis 2.png",
+    "file": "photos/cuphophyllus-pratensis-2.jpg"
    }
   ]
  },
  {
   "id": "cyclocybe-aegerita",
   "name": "Cyclocybe aegerita",
+  "current": "",
+  "list": "2c",
   "topic": "Cl",
   "common": "pioppino",
   "lookalikes": [
@@ -1272,42 +1423,72 @@
   "note": "",
   "photos": [
    {
-    "author": "Edoardo Gubinelli",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=550605",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cyclocybe%20cylindracea%20EG.jpg",
-    "file": "photos/cyclocybe-aegerita.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cyclocybe aegerita 1.JPG",
+    "file": "photos/cyclocybe-aegerita-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cyclocybe aegerita 2.JPG",
+    "file": "photos/cyclocybe-aegerita-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cyclocybe aegerita 3.jpg",
+    "file": "photos/cyclocybe-aegerita-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cyclocybe aegerita 4.jpg",
+    "file": "photos/cyclocybe-aegerita-4.jpg"
    }
   ]
  },
  {
   "id": "hygrophorus-penarioides",
   "name": "Hygrophorus penarioides",
+  "current": "",
+  "list": "2c",
   "topic": "Hy",
   "common": "",
   "lookalikes": [
-   "hygrophorus-penarius",
    "hygrophorus-russula",
-   "russula-delica"
+   "russula-delica",
+   "lactarius-piperatus"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=510527",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Hygrophorus%20penarioides%20MF.jpg",
-    "file": "photos/hygrophorus-penarioides.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hygrophorus penarioides 1.jpg",
+    "file": "photos/hygrophorus-penarioides-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hygrophorus penarioides 2.jpg",
+    "file": "photos/hygrophorus-penarioides-2.jpg"
    }
   ]
  },
  {
   "id": "hygrophorus-penarius",
   "name": "Hygrophorus penarius",
+  "current": "",
+  "list": "",
   "topic": "Hy",
   "common": "",
   "lookalikes": [
@@ -1318,44 +1499,45 @@
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Archenzo",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Hygrophorus_penarius.JPG",
-    "license": "CC BY-SA 3.0",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Hygrophorus_penarius.JPG/960px-Hygrophorus_penarius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/hygrophorus-penarius.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "hygrophorus-russula",
   "name": "Hygrophorus russula",
+  "current": "",
+  "list": "2c",
   "topic": "Hy",
   "common": "",
   "lookalikes": [
    "hygrophorus-penarioides",
-   "lactarius-vinosus",
-   "russula-emetica"
+   "russula-vesca",
+   "russula-torulosa"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=102423",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Hygrophorus%20russula%20AV.jpg",
-    "file": "photos/hygrophorus-russula.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hygrophorus russula 1.jpg",
+    "file": "photos/hygrophorus-russula-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hygrophorus russula 2.jpg",
+    "file": "photos/hygrophorus-russula-2.jpg"
    }
   ]
  },
  {
   "id": "pleurotus-ostreatus",
   "name": "Pleurotus ostreatus",
+  "current": "",
+  "list": "2c",
   "topic": "Pl",
   "common": "orecchione",
   "lookalikes": [
@@ -1370,18 +1552,19 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Donini",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=174220",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Pleurotus%20ostreatus%20MD.jpg",
-    "file": "photos/pleurotus-ostreatus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Pleurotus ostreatus 1.JPG",
+    "file": "photos/pleurotus-ostreatus-1.jpg"
    }
   ]
  },
  {
   "id": "tricholoma-terreum",
   "name": "Tricholoma terreum",
+  "current": "",
+  "list": "2c",
   "topic": "Tr",
   "common": "",
   "lookalikes": [
@@ -1394,55 +1577,38 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=216171",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Tricholoma%20terreum%20MF.jpg",
-    "file": "photos/tricholoma-terreum.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma terreum 1.JPG",
+    "file": "photos/tricholoma-terreum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma terreum 2.JPG",
+    "file": "photos/tricholoma-terreum-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma terreum 3.jpg",
+    "file": "photos/tricholoma-terreum-3.jpg"
    }
   ]
  },
  {
   "id": "amanita-phalloides",
   "name": "Amanita phalloides",
+  "current": "",
+  "list": "2a",
   "topic": "",
   "common": "tignosa verdognola",
   "lookalikes": [
    "russula-virescens",
-   "agaricus-campestris",
-   "amanita-caesarea"
-  ],
-  "aliases": [],
-  "edibility": "mortale",
-  "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=178461",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20phalloides%20MF.jpg",
-    "file": "photos/amanita-phalloides.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-phalloides/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita_phalloidesmgw-22.jpg",
-    "file": "photos/amanita-phalloides-2.jpg"
-   }
-  ]
- },
- {
-  "id": "amanita-verna",
-  "name": "Amanita verna",
-  "topic": "",
-  "common": "tignosa primaverile",
-  "lookalikes": [
-   "agaricus-arvensis",
-   "amanita-virosa",
+   "russula-heterophylla",
    "agaricus-campestris"
   ],
   "aliases": [],
@@ -1450,74 +1616,178 @@
   "note": "",
   "photos": [
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-verna/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita-verna2.jpeg",
-    "file": "photos/amanita-verna.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides 1.jpg",
+    "file": "photos/amanita-phalloides-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides 2.JPG",
+    "file": "photos/amanita-phalloides-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides 3.JPG",
+    "file": "photos/amanita-phalloides-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides 4.jpg",
+    "file": "photos/amanita-phalloides-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides 5.jpg",
+    "file": "photos/amanita-phalloides-5.jpg"
    }
   ]
  },
  {
-  "id": "amanita-virosa",
-  "name": "Amanita virosa",
+  "id": "amanita-verna",
+  "name": "Amanita verna",
+  "current": "",
+  "list": "2a",
   "topic": "",
-  "common": "tignosa bianca",
+  "common": "tignosa primaverile",
   "lookalikes": [
-   "amanita-verna",
-   "agaricus-arvensis",
-   "macrolepiota-mastoidea"
+   "amanita-phalloides-var-alba",
+   "amanita-virosa",
+   "agaricus-arvensis"
   ],
   "aliases": [],
   "edibility": "mortale",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=163692",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20virosa%20MF.jpg",
-    "file": "photos/amanita-virosa.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita verna 1.jpg",
+    "file": "photos/amanita-verna-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-virosa/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita-virosa2.jpg",
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita verna 2.jpg",
+    "file": "photos/amanita-verna-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita verna 3.jpg",
+    "file": "photos/amanita-verna-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita verna 4.jpg",
+    "file": "photos/amanita-verna-4.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita verna 5.JPG",
+    "file": "photos/amanita-verna-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "amanita-virosa",
+  "name": "Amanita virosa",
+  "current": "",
+  "list": "2a",
+  "topic": "",
+  "common": "tignosa bianca",
+  "lookalikes": [
+   "amanita-verna",
+   "amanita-phalloides-var-alba",
+   "agaricus-arvensis"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita virosa 1.jpg",
+    "file": "photos/amanita-virosa-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita virosa 2.jpg",
     "file": "photos/amanita-virosa-2.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita virosa 3.jpg",
+    "file": "photos/amanita-virosa-3.jpg"
+   },
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita virosa 4.jpg",
+    "file": "photos/amanita-virosa-4.jpg"
    }
   ]
  },
  {
   "id": "amanita-muscaria",
   "name": "Amanita muscaria",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "ovolo malefico",
   "lookalikes": [
    "amanita-caesarea",
    "amanita-pantherina",
-   "russula-emetica"
+   "russula-luteotacta"
   ],
   "aliases": [],
   "edibility": "tossico",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=161267",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20muscaria%20AV.jpg",
-    "file": "photos/amanita-muscaria.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita muscaria 1.JPG",
+    "file": "photos/amanita-muscaria-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita muscaria 2.JPG",
+    "file": "photos/amanita-muscaria-2.jpg"
    }
   ]
  },
  {
   "id": "amanita-pantherina",
   "name": "Amanita pantherina",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "tignosa bruna",
   "lookalikes": [
@@ -1530,34 +1800,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=156565",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20pantherina%20MF.jpg",
-    "file": "photos/amanita-pantherina.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita pantherina 1.jpg",
+    "file": "photos/amanita-pantherina-1.jpg"
    },
    {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-pantherina/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita-pantherina7-e1543852085594.jpg",
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita pantherina 2.jpg",
     "file": "photos/amanita-pantherina-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-pantherina/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amanita-pantherina9-e1543851932591.jpg",
-    "file": "photos/amanita-pantherina-3.jpg"
    }
   ]
  },
  {
   "id": "amanita-ovoidea",
   "name": "Amanita ovoidea",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "farinaccio",
   "lookalikes": [
@@ -1568,28 +1830,13 @@
   "aliases": [],
   "edibility": "sospetto",
   "note": "facile confusione con la tossica Amanita proxima",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=156329",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20ovoidea%20MF.jpg",
-    "file": "photos/amanita-ovoidea.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/amanita-ovoidea/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/amaniovoidea.jpg",
-    "file": "photos/amanita-ovoidea-2.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "amanita-proxima",
   "name": "Amanita proxima",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1600,20 +1847,13 @@
   "aliases": [],
   "edibility": "tossico",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=172017",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Amanita%20proxima%20MF.jpg",
-    "file": "photos/amanita-proxima.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "galerina-marginata",
   "name": "Galerina marginata",
+  "current": "",
+  "list": "2a",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1626,18 +1866,19 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=253217",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Galerina%20marginata%20AV.jpg",
-    "file": "photos/galerina-marginata.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Galerina marginata 1.jpg",
+    "file": "photos/galerina-marginata-1.jpg"
    }
   ]
  },
  {
   "id": "omphalotus-olearius",
   "name": "Omphalotus olearius",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "fungo dell'olivo",
   "lookalikes": [
@@ -1650,18 +1891,47 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=288943",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Omphalotus%20olearius%20MF.jpg",
-    "file": "photos/omphalotus-olearius.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Omphalotus olearius 1.JPG",
+    "file": "photos/omphalotus-olearius-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Omphalotus olearius 2.JPG",
+    "file": "photos/omphalotus-olearius-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Omphalotus olearius 3.JPG",
+    "file": "photos/omphalotus-olearius-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Omphalotus olearius 4.JPG",
+    "file": "photos/omphalotus-olearius-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Omphalotus olearius 5.jpg",
+    "file": "photos/omphalotus-olearius-5.jpg"
    }
   ]
  },
  {
   "id": "tricholoma-pardinum",
   "name": "Tricholoma pardinum",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1674,18 +1944,47 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=356853",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Tricholoma%20pardinum%20AV.jpg",
-    "file": "photos/tricholoma-pardinum.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma pardinum 1.jpg",
+    "file": "photos/tricholoma-pardinum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma pardinum 2.jpg",
+    "file": "photos/tricholoma-pardinum-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma pardinum 3.jpg",
+    "file": "photos/tricholoma-pardinum-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma pardinum 4.jpg",
+    "file": "photos/tricholoma-pardinum-4.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma pardinum 5.jpg",
+    "file": "photos/tricholoma-pardinum-5.jpg"
    }
   ]
  },
  {
   "id": "tricholoma-equestre",
   "name": "Tricholoma equestre",
+  "current": "",
+  "list": "2a",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1698,18 +1997,61 @@
   "note": "",
   "photos": [
    {
-    "author": "Matthias Renner",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Tricholoma_equestre.jpg",
-    "license": "CC BY-SA 3.0",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tricholoma_equestre.jpg/960px-Tricholoma_equestre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/tricholoma-equestre.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Trcholoma equestre 1.jpg",
+    "file": "photos/tricholoma-equestre-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 2.jpg",
+    "file": "photos/tricholoma-equestre-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 3.jpg",
+    "file": "photos/tricholoma-equestre-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 4.jpg",
+    "file": "photos/tricholoma-equestre-4.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 5.jpg",
+    "file": "photos/tricholoma-equestre-5.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 6.jpg",
+    "file": "photos/tricholoma-equestre-6.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma equestre 7.jpg",
+    "file": "photos/tricholoma-equestre-7.jpg"
    }
   ]
  },
  {
   "id": "tricholoma-sulphureum",
   "name": "Tricholoma sulphureum",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1722,18 +2064,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=227491",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Tricholoma%20sulphureum%20MF.jpg",
-    "file": "photos/tricholoma-sulphureum.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma sulphureum 1.png",
+    "file": "photos/tricholoma-sulphureum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma sulphureum 2.jpg",
+    "file": "photos/tricholoma-sulphureum-2.jpg"
    }
   ]
  },
  {
   "id": "tricholoma-bresadolanum",
   "name": "Tricholoma bresadolanum",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1746,18 +2096,33 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=316427",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Tricholoma%20bresadolanum%20MF.jpg",
-    "file": "photos/tricholoma-bresadolanum.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma bresadolanum 1.jpg",
+    "file": "photos/tricholoma-bresadolanum-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma bresadolanum 2.jpg",
+    "file": "photos/tricholoma-bresadolanum-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma bresadolanum 3.JPG",
+    "file": "photos/tricholoma-bresadolanum-3.jpg"
    }
   ]
  },
  {
   "id": "agaricus-xanthodermus",
   "name": "Agaricus xanthodermus",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1772,23 +2137,31 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=155072",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Agaricus%20xanthodermus%20MF.jpg",
-    "file": "photos/agaricus-xanthodermus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus xanthodermus 1.JPG",
+    "file": "photos/agaricus-xanthodermus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Agaricus xanthodermus 2.jpg",
+    "file": "photos/agaricus-xanthodermus-2.jpg"
    }
   ]
  },
  {
   "id": "rubroboletus-satanas",
   "name": "Rubroboletus satanas",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "porcino malefico",
   "lookalikes": [
    "butyriboletus-regius",
-   "suillellus-luridus",
+   "rubroboletus-lupinus",
    "boletus-aereus"
   ],
   "aliases": [
@@ -1798,23 +2171,45 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=809241",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Rubroboletus%20satanas%20MF.jpg",
-    "file": "photos/rubroboletus-satanas.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus satanas 1.JPG",
+    "file": "photos/rubroboletus-satanas-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus satanas 2.jpg",
+    "file": "photos/rubroboletus-satanas-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus satanas 3.jpg",
+    "file": "photos/rubroboletus-satanas-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus satanas 4.jpg",
+    "file": "photos/rubroboletus-satanas-4.jpg"
    }
   ]
  },
  {
   "id": "rubroboletus-lupinus",
   "name": "Rubroboletus lupinus",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
    "rubroboletus-satanas",
-   "suillellus-luridus",
+   "xerocomus-dryophilus",
    "butyriboletus-regius"
   ],
   "aliases": [],
@@ -1822,24 +2217,39 @@
   "note": "",
   "photos": [
    {
-    "author": "Bernypisa",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Boletus_lupinus2.jpg",
-    "license": "CC BY-SA 3.0",
-    "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Boletus_lupinus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "file": "photos/rubroboletus-lupinus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus lupinus 1.jpg",
+    "file": "photos/rubroboletus-lupinus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus lupinus 2.JPG",
+    "file": "photos/rubroboletus-lupinus-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Rubroboletus lupinus 3.jpg",
+    "file": "photos/rubroboletus-lupinus-3.jpg"
    }
   ]
  },
  {
   "id": "suillellus-luridus",
   "name": "Suillellus luridus",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
    "rubroboletus-satanas",
    "cyanoboletus-pulverulentus",
-   "boletus-reticulatus"
+   "boletus-aestivalis"
   ],
   "aliases": [
    "Boletus luridus",
@@ -1848,92 +2258,47 @@
   ],
   "edibility": "sospetto",
   "note": "tossico crudo",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=102402",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Suillellus%20luridus%20MF.jpg",
-    "file": "photos/suillellus-luridus.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/ferre-2/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/suilellusluridus2.jpg",
-    "file": "photos/suillellus-luridus-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/ferre-2/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/suilellusluridus.jpg",
-    "file": "photos/suillellus-luridus-3.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "tylopilus-felleus",
   "name": "Tylopilus felleus",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "porcino del fiele",
   "lookalikes": [
    "boletus-edulis",
-   "boletus-reticulatus",
+   "boletus-aestivalis",
    "leccinum-scabrum"
   ],
   "aliases": [],
   "edibility": "non commestibile",
   "note": "sapore molto amaro",
-  "photos": [
-   {
-    "author": "Fabio Tomaselli",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=122480",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Tylopilus%20felleus%20FT.jpg",
-    "file": "photos/tylopilus-felleus.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/tylopilus-felleus/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/12/tylopilus_felleus_x.jpg",
-    "file": "photos/tylopilus-felleus-2.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "cyanoboletus-pulverulentus",
   "name": "Cyanoboletus pulverulentus",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
    "imleria-badia",
    "suillellus-luridus",
-   "boletus-reticulatus"
+   "boletus-aestivalis"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Federico Calledda",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=550673",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cyanoboletus%20pulverulentus%20FC.jpg",
-    "file": "photos/cyanoboletus-pulverulentus.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "clitocybe-dealbata",
   "name": "Clitocybe dealbata",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -1946,24 +2311,32 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=216184",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Clitocybe%20dealbata%20MF.jpg",
-    "file": "photos/clitocybe-dealbata.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Clitocybe dealbata 1.jpg",
+    "file": "photos/clitocybe-dealbata-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Clitocybe dealbata 2.jpg",
+    "file": "photos/clitocybe-dealbata-2.jpg"
    }
   ]
  },
  {
   "id": "infundibulicybe-geotropa",
   "name": "Infundibulicybe geotropa",
+  "current": "",
+  "list": "2c",
   "topic": "",
   "common": "",
   "lookalikes": [
    "clitocybe-dealbata",
    "calocybe-gambosa",
-   "hygrophorus-penarius"
+   "hygrophorus-penarioides"
   ],
   "aliases": [
    "Clitocybe geotropa"
@@ -1972,24 +2345,25 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=487940",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Infundibulicybe%20geotropa%20AV.jpg",
-    "file": "photos/infundibulicybe-geotropa.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Infundibulicybe geotropa 1.jpg",
+    "file": "photos/infundibulicybe-geotropa-1.jpg"
    }
   ]
  },
  {
   "id": "cortinarius-orellanus",
   "name": "Cortinarius orellanus",
+  "current": "",
+  "list": "2a",
   "topic": "",
   "common": "",
   "lookalikes": [
    "cantharellus-cibarius",
    "hypholoma-fasciculare",
-   "lactarius-vinosus"
+   "cortinarius-speciosissimus"
   ],
   "aliases": [
    "Cortunarius orellanus"
@@ -1998,18 +2372,47 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=158559",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Cortinarius%20orellanus%20AV.jpg",
-    "file": "photos/cortinarius-orellanus.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius orellanus 1.jpg",
+    "file": "photos/cortinarius-orellanus-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius orellanus 2.jpg",
+    "file": "photos/cortinarius-orellanus-2.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius orellanus 3.jpg",
+    "file": "photos/cortinarius-orellanus-3.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius orellanus 4.jpg",
+    "file": "photos/cortinarius-orellanus-4.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius orellanus 5.jpg",
+    "file": "photos/cortinarius-orellanus-5.jpg"
    }
   ]
  },
  {
   "id": "entoloma-sinuatum",
   "name": "Entoloma sinuatum",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2024,23 +2427,52 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=224074",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Entoloma%20sinuatum%20AV.jpg",
-    "file": "photos/entoloma-sinuatum.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Entoloma sinuatum 1.jpg",
+    "file": "photos/entoloma-sinuatum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Entoloma sinuatum 2.jpg",
+    "file": "photos/entoloma-sinuatum-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Entoloma sinuatum 3.jpg",
+    "file": "photos/entoloma-sinuatum-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Entoloma sinuatum 4.jpg",
+    "file": "photos/entoloma-sinuatum-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Entolona sinuatum 5.jpg",
+    "file": "photos/entoloma-sinuatum-5.jpg"
    }
   ]
  },
  {
   "id": "gyromitra-esculenta",
   "name": "Gyromitra esculenta",
+  "current": "",
+  "list": "2a",
   "topic": "",
   "common": "falsa spugnola",
   "lookalikes": [
    "morchella-esculenta",
-   "auricularia-auricula-judae",
+   "morchella-conica",
    "ramaria-formosa"
   ],
   "aliases": [],
@@ -2048,18 +2480,19 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=236690",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Gyromitra%20esculenta%20AV.jpg",
-    "file": "photos/gyromitra-esculenta.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Gyromitra esculenta 1.jpg",
+    "file": "photos/gyromitra-esculenta-1.jpg"
    }
   ]
  },
  {
   "id": "hebeloma-sinapizans",
   "name": "Hebeloma sinapizans",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2072,23 +2505,31 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=140872",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Hebeloma%20sinapizans%20MF.jpg",
-    "file": "photos/hebeloma-sinapizans.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hebeloma sinapizans 1.jpg",
+    "file": "photos/hebeloma-sinapizans-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hebeloma sinapizans 2.jpg",
+    "file": "photos/hebeloma-sinapizans-2.jpg"
    }
   ]
  },
  {
   "id": "hypholoma-fasciculare",
   "name": "Hypholoma fasciculare",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "falso chiodino",
   "lookalikes": [
    "armillaria-mellea",
-   "cyclocybe-aegerita",
+   "hypholoma-lateritium",
    "galerina-marginata"
   ],
   "aliases": [],
@@ -2096,18 +2537,33 @@
   "note": "",
   "photos": [
    {
-    "author": "Jörg Hempel",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Hypholoma_fasciculare_LC0091.jpg",
-    "license": "CC BY-SA 2.0 de",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hypholoma_fasciculare_LC0091.jpg/960px-Hypholoma_fasciculare_LC0091.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/hypholoma-fasciculare.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hypholoma fasciculare 1.JPG",
+    "file": "photos/hypholoma-fasciculare-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hypholoma fasciculare 2.jpg",
+    "file": "photos/hypholoma-fasciculare-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hypholoma fasciculare 3.jpg",
+    "file": "photos/hypholoma-fasciculare-3.jpg"
    }
   ]
  },
  {
   "id": "inocybe-fastigiata",
   "name": "Inocybe fastigiata",
+  "current": "Pseudosperma rimosum",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2122,23 +2578,80 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=830693",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Pseudosperma%20rimosum%20MF.jpg",
-    "file": "photos/inocybe-fastigiata.jpg"
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 1.jpg",
+    "file": "photos/inocybe-fastigiata-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 2.png",
+    "file": "photos/inocybe-fastigiata-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 3.jpg",
+    "file": "photos/inocybe-fastigiata-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 4.JPG",
+    "file": "photos/inocybe-fastigiata-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 5.jpg",
+    "file": "photos/inocybe-fastigiata-5.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 6.JPG",
+    "file": "photos/inocybe-fastigiata-6.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 8.jpg",
+    "file": "photos/inocybe-fastigiata-7.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 9.jpg",
+    "file": "photos/inocybe-fastigiata-8.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Inocybe fastigiata 10.jpg",
+    "file": "photos/inocybe-fastigiata-9.jpg"
    }
   ]
  },
  {
   "id": "lepiota-cristata",
   "name": "Lepiota cristata",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
    "macrolepiota-mastoidea",
-   "lepiota-clypeolaria",
+   "lepiota-helveola",
    "marasmius-oreades"
   ],
   "aliases": [],
@@ -2146,18 +2659,26 @@
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=220815",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lepiota%20cristata%20MF.jpg",
-    "file": "photos/lepiota-cristata.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota cristata 1.jpg",
+    "file": "photos/lepiota-cristata-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota cristata 2.jpg",
+    "file": "photos/lepiota-cristata-2.jpg"
    }
   ]
  },
  {
   "id": "lepiota-clypeolaria",
   "name": "Lepiota clypeolaria",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2168,20 +2689,13 @@
   "aliases": [],
   "edibility": "tossico",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=216879",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lepiota%20clypeolaria%20MF.jpg",
-    "file": "photos/lepiota-clypeolaria.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "mycetinis-scorodonius",
   "name": "Mycetinis scorodonius",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2194,20 +2708,13 @@
   ],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=501417",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Mycetinis%20scorodonius%20MF.jpg",
-    "file": "photos/mycetinis-scorodonius.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "gymnopus-perforans",
   "name": "Gymnopus perforans",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
@@ -2220,49 +2727,57 @@
   ],
   "edibility": "non commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Drew Parker (mycotrope), Mushroom Observer",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:2011-07-28_Gymnopus_perforans_(Hoffm.)_Anton%C3%ADn_%26_Noordel_160144.jpg",
-    "license": "CC BY-SA 3.0",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2011-07-28_Gymnopus_perforans_%28Hoffm.%29_Anton%C3%ADn_%26_Noordel_160144.jpg/960px-2011-07-28_Gymnopus_perforans_%28Hoffm.%29_Anton%C3%ADn_%26_Noordel_160144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/gymnopus-perforans.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "mycena-pura",
   "name": "Mycena pura",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
    "marasmius-oreades",
    "clitocybe-dealbata",
-   "lactarius-vinosus"
+   "inocybe-fastigiata"
   ],
   "aliases": [],
   "edibility": "tossico",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=188082",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Mycena%20pura%20MF.jpg",
-    "file": "photos/mycena-pura.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Mycena pura 1.png",
+    "file": "photos/mycena-pura-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Mycena pura 2.jpg",
+    "file": "photos/mycena-pura-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Mycena pura 3.jpg",
+    "file": "photos/mycena-pura-3.jpg"
    }
   ]
  },
  {
   "id": "paxillus-involutus",
   "name": "Paxillus involutus",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
    "lactarius-deliciosus",
-   "imleria-badia",
+   "xerocomus-subtomentosus",
    "hydnum-repandum"
   ],
   "aliases": [],
@@ -2270,66 +2785,82 @@
   "note": "sindrome paxillica, anche mortale",
   "photos": [
    {
-    "author": "Marco Donini",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=191172",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Paxillus%20involutus%20MD.jpg",
-    "file": "photos/paxillus-involutus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Paxillus involutus 1.png",
+    "file": "photos/paxillus-involutus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Paxillus involutus 2.jpg",
+    "file": "photos/paxillus-involutus-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Paxillus involutus 3.jpg",
+    "file": "photos/paxillus-involutus-3.jpg"
    }
   ]
  },
  {
   "id": "ramaria-formosa",
   "name": "Ramaria formosa",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
-   "ramaria-aurea",
    "morchella-esculenta",
-   "cantharellus-cibarius"
+   "cantharellus-cibarius",
+   "hydnum-rufescens"
   ],
   "aliases": [],
   "edibility": "tossico",
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=355626",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Ramaria%20formosa%20AV.jpg",
-    "file": "photos/ramaria-formosa.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Ramaria formosa.jpg",
+    "file": "photos/ramaria-formosa-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Ramaria formosa 10610.JPG",
+    "file": "photos/ramaria-formosa-2.jpg"
    }
   ]
  },
  {
   "id": "ramaria-aurea",
   "name": "Ramaria aurea",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
    "ramaria-formosa",
    "cantharellus-cibarius",
-   "craterellus-lutescens"
+   "cantharellus-lutescens"
   ],
   "aliases": [],
   "edibility": "commestibile",
   "note": "",
-  "photos": [
-   {
-    "author": "Ramaria_aurea1.JPG : böhringer friedrich derivative work: Ak ccm",
-    "source": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:2012-09-03_Ramaria_aurea_crop.jpg",
-    "license": "CC BY-SA 2.5",
-    "original": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2012-09-03_Ramaria_aurea_crop.jpg/960px-2012-09-03_Ramaria_aurea_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "file": "photos/ramaria-aurea.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "russula-emetica",
   "name": "Russula emetica",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "colombina rossa",
   "lookalikes": [
@@ -2340,72 +2871,34 @@
   "aliases": [],
   "edibility": "tossico",
   "note": "",
-  "photos": [
-   {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=191650",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20emetica%20AV.jpg",
-    "file": "photos/russula-emetica.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-emetica/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/russulaemetica_1.jpg",
-    "file": "photos/russula-emetica-2.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-emetica/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/russulaemetica_2.jpg",
-    "file": "photos/russula-emetica-3.jpg"
-   },
-   {
-    "author": "universoalpino.com",
-    "source": "Universo alpino",
-    "url": "https://universoalpino.com/russula-emetica/",
-    "license": "Per gentile concessione di universoalpino.com",
-    "original": "https://universoalpino.com/wp-content/uploads/2018/11/russulaemetica_3.jpg",
-    "file": "photos/russula-emetica-4.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "russula-foetens",
   "name": "Russula foetens",
+  "current": "",
+  "list": "",
   "topic": "",
   "common": "",
   "lookalikes": [
    "russula-delica",
    "russula-aurea",
-   "lactifluus-piperatus"
+   "lactarius-piperatus"
   ],
   "aliases": [],
   "edibility": "tossico",
   "note": "",
-  "photos": [
-   {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=187177",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20foetens%20MF.jpg",
-    "file": "photos/russula-foetens.jpg"
-   }
-  ]
+  "photos": []
  },
  {
   "id": "russula-luteotacta",
   "name": "Russula luteotacta",
+  "current": "",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
-   "russula-emetica",
+   "russula-vesca",
    "russula-aurea",
    "russula-cyanoxantha"
   ],
@@ -2414,38 +2907,799 @@
   "note": "",
   "photos": [
    {
-    "author": "Alessandro Valdagni",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=269986",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Russula%20luteotacta%20AV.jpg",
-    "file": "photos/russula-luteotacta.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula luteotacta 2.jpg",
+    "file": "photos/russula-luteotacta-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula luteotacta 2714.JPG",
+    "file": "photos/russula-luteotacta-2.jpg"
    }
   ]
  },
  {
-  "id": "lactifluus-piperatus",
-  "name": "Lactifluus piperatus",
+  "id": "lactarius-piperatus",
+  "name": "Lactarius piperatus",
+  "current": "Lactifluus piperatus",
+  "list": "2b",
   "topic": "",
   "common": "",
   "lookalikes": [
    "russula-delica",
-   "lactarius-deterrimus",
-   "russula-foetens"
+   "hygrophorus-penarioides",
+   "hydnum-albidum"
   ],
-  "aliases": [
-   "Lactarius piperatus"
-  ],
-  "edibility": "non commestibile",
+  "aliases": [],
+  "edibility": "tossico",
   "note": "",
   "photos": [
    {
-    "author": "Marco Floriani",
-    "source": "Gruppo Micologico «G. Bresadola» – MUSE",
-    "url": "https://www2.muse.it/bresadola/galleria_sp.asp?sp=431774",
-    "license": "Uso non commerciale citando l'autore",
-    "original": "https://www2.muse.it/bresadola/foto_1200/Lactifluus%20piperatus%20MF.jpg",
-    "file": "photos/lactifluus-piperatus.jpg"
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius piperatus 1.jpg",
+    "file": "photos/lactarius-piperatus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius piperatus 2.jpg",
+    "file": "photos/lactarius-piperatus-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "amanita-phalloides-var-alba",
+  "name": "Amanita phalloides var. alba",
+  "current": "",
+  "list": "2a",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "amanita-verna",
+   "amanita-virosa",
+   "agaricus-arvensis"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Mauro Faraoni",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides var. alba 1.JPG",
+    "file": "photos/amanita-phalloides-var-alba-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides var. alba 2.jpg",
+    "file": "photos/amanita-phalloides-var-alba-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides var. alba 3.jpg",
+    "file": "photos/amanita-phalloides-var-alba-3.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides var. alba 4.jpg",
+    "file": "photos/amanita-phalloides-var-alba-4.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Amanita phalloides var. alba 5.jpg",
+    "file": "photos/amanita-phalloides-var-alba-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cortinarius-speciosissimus",
+  "name": "Cortinarius speciosissimus",
+  "current": "Cortinarius rubellus",
+  "list": "2a",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "cortinarius-orellanus",
+   "cantharellus-cibarius",
+   "hypholoma-fasciculare"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius speciosissimus 1.jpg",
+    "file": "photos/cortinarius-speciosissimus-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius speciosissimus 2.jpg",
+    "file": "photos/cortinarius-speciosissimus-2.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Cortinarius speciosissimus 3.jpg",
+    "file": "photos/cortinarius-speciosissimus-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "lepiota-brunneoincarnata",
+  "name": "Lepiota brunneoincarnata",
+  "current": "",
+  "list": "2a",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "lepiota-helveola",
+   "lepiota-subincarnata",
+   "macrolepiota-mastoidea"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota brunneoincarnata 1.jpg",
+    "file": "photos/lepiota-brunneoincarnata-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota brunneoincarnata 2.jpg",
+    "file": "photos/lepiota-brunneoincarnata-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "lepiota-helveola",
+  "name": "Lepiota helveola",
+  "current": "",
+  "list": "2a",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "lepiota-brunneoincarnata",
+   "lepiota-subincarnata",
+   "lepiota-cristata"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota helveola 1.jpg",
+    "file": "photos/lepiota-helveola-1.jpg"
+   },
+   {
+    "author": "Romano Montanari",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota helveola 2.jpg",
+    "file": "photos/lepiota-helveola-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "lepiota-subincarnata",
+  "name": "Lepiota subincarnata",
+  "current": "",
+  "list": "2a",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "lepiota-helveola",
+   "lepiota-brunneoincarnata",
+   "lepiota-cristata"
+  ],
+  "aliases": [],
+  "edibility": "mortale",
+  "note": "",
+  "photos": [
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota subincarnata 1.jpg",
+    "file": "photos/lepiota-subincarnata-1.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota subincarnata 2.jpg",
+    "file": "photos/lepiota-subincarnata-2.jpg"
+   },
+   {
+    "author": "Bruno Berta",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lepiota subincarnata 3.jpg",
+    "file": "photos/lepiota-subincarnata-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hypholoma-lateritium",
+  "name": "Hypholoma lateritium",
+  "current": "",
+  "list": "2b",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "hypholoma-fasciculare",
+   "armillaria-mellea",
+   "cyclocybe-aegerita"
+  ],
+  "aliases": [],
+  "edibility": "tossico",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hypholoma lateritium 1.png",
+    "file": "photos/hypholoma-lateritium-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hypholoma lateritium 2.jpg",
+    "file": "photos/hypholoma-lateritium-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "russula-torulosa",
+  "name": "Russula torulosa",
+  "current": "",
+  "list": "2b",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "russula-cyanoxantha",
+   "russula-vesca",
+   "russula-luteotacta"
+  ],
+  "aliases": [],
+  "edibility": "tossico",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula torulosa 1.JPG",
+    "file": "photos/russula-torulosa-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula torulosa 2.JPG",
+    "file": "photos/russula-torulosa-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hemileccinum-impolitum",
+  "name": "Hemileccinum impolitum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "leccinellum-crocipodium",
+   "boletus-aestivalis",
+   "butyriboletus-regius"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hemileccinum impolitum 1.jpg",
+    "file": "photos/hemileccinum-impolitum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hemileccinum impolitum 2.JPG",
+    "file": "photos/hemileccinum-impolitum-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hemileccinum impolitum 3.JPG",
+    "file": "photos/hemileccinum-impolitum-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hydnum-albidum",
+  "name": "Hydnum albidum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "hydnum-repandum",
+   "hydnum-rufescens",
+   "russula-delica"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hydnum albidum 1.JPG",
+    "file": "photos/hydnum-albidum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hydnum albidum 2.jpg",
+    "file": "photos/hydnum-albidum-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hydnum-rufescens",
+  "name": "Hydnum rufescens",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "hydnum-repandum",
+   "hydnum-albidum",
+   "cantharellus-cibarius"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Hydnum rufescens 1.jpg",
+    "file": "photos/hydnum-rufescens-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "lactarius-sanguifluus",
+  "name": "Lactarius sanguifluus",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "lactarius-deliciosus",
+   "lactarius-piperatus",
+   "russula-luteotacta"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius sanguifluus 1.JPG",
+    "file": "photos/lactarius-sanguifluus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius sanguifluus 2.JPG",
+    "file": "photos/lactarius-sanguifluus-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius sanguifluus 3.JPG",
+    "file": "photos/lactarius-sanguifluus-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius sanguifluus 4.jpg",
+    "file": "photos/lactarius-sanguifluus-4.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Lactarius sanguifluus 5.jpg",
+    "file": "photos/lactarius-sanguifluus-5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "leccinellum-crocipodium",
+  "name": "Leccinellum crocipodium",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "hemileccinum-impolitum",
+   "leccinum-duriusculum",
+   "suillus-granulatus"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinellum crocipodium 1.JPG",
+    "file": "photos/leccinellum-crocipodium-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinellum crocipodium 2.JPG",
+    "file": "photos/leccinellum-crocipodium-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinellum crocipodium 3.JPG",
+    "file": "photos/leccinellum-crocipodium-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "leccinum-aurantiacum",
+  "name": "Leccinum aurantiacum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "leccinum-quercinum",
+   "leccinum-duriusculum",
+   "leccinellum-crocipodium"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinum aurantiacum 1.jpg",
+    "file": "photos/leccinum-aurantiacum-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "leccinum-duriusculum",
+  "name": "Leccinum duriusculum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "leccinum-quercinum",
+   "leccinum-aurantiacum",
+   "boletus-edulis"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinum duriusculum 1.png",
+    "file": "photos/leccinum-duriusculum-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "leccinum-quercinum",
+  "name": "Leccinum quercinum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "leccinum-aurantiacum",
+   "leccinum-duriusculum",
+   "leccinellum-crocipodium"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinum quercinum 1.jpg",
+    "file": "photos/leccinum-quercinum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Leccinum quercinum 2.jpg",
+    "file": "photos/leccinum-quercinum-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "morchella-conica",
+  "name": "Morchella conica",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "morchella-esculenta",
+   "gyromitra-esculenta",
+   "ramaria-formosa"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Morchella conica 1.JPG",
+    "file": "photos/morchella-conica-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Morchella conica 2.JPG",
+    "file": "photos/morchella-conica-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Morchella conica 3.JPG",
+    "file": "photos/morchella-conica-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Morchella conica 4.jpg",
+    "file": "photos/morchella-conica-4.jpg"
+   }
+  ]
+ },
+ {
+  "id": "russula-heterophylla",
+  "name": "Russula heterophylla",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "russula-cyanoxantha",
+   "russula-virescens",
+   "amanita-phalloides"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula heterophylla 1.JPG",
+    "file": "photos/russula-heterophylla-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula heterophylla 2.JPG",
+    "file": "photos/russula-heterophylla-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "russula-vesca",
+  "name": "Russula vesca",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "russula-heterophylla",
+   "russula-cyanoxantha",
+   "russula-torulosa"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula vesca 1.JPG",
+    "file": "photos/russula-vesca-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula vesca 2.jpg",
+    "file": "photos/russula-vesca-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Russula vesca 3.jpg",
+    "file": "photos/russula-vesca-3.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "russula vesca 4.jpg",
+    "file": "photos/russula-vesca-4.jpg"
+   }
+  ]
+ },
+ {
+  "id": "tricholoma-acerbum",
+  "name": "Tricholoma acerbum",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "hebeloma-sinapizans",
+   "calocybe-gambosa",
+   "entoloma-sinuatum"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma acerbum 1.jpg",
+    "file": "photos/tricholoma-acerbum-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma acerbum 2.jpg",
+    "file": "photos/tricholoma-acerbum-2.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Tricholoma acerbum 3.jpg",
+    "file": "photos/tricholoma-acerbum-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "xerocomus-dryophilus",
+  "name": "Xerocomus dryophilus",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "xerocomus-subtomentosus",
+   "rubroboletus-lupinus",
+   "suillus-granulatus"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Xerocomus dryophilus 1.JPG",
+    "file": "photos/xerocomus-dryophilus-1.jpg"
+   },
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Xerocomus dryophylus 2.JPG",
+    "file": "photos/xerocomus-dryophilus-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "xerocomus-subtomentosus",
+  "name": "Xerocomus subtomentosus",
+  "current": "",
+  "list": "2c",
+  "topic": "",
+  "common": "",
+  "lookalikes": [
+   "xerocomus-dryophilus",
+   "suillus-granulatus",
+   "leccinellum-crocipodium"
+  ],
+  "aliases": [],
+  "edibility": "commestibile",
+  "note": "",
+  "photos": [
+   {
+    "author": "Marta Falasconi",
+    "source": "Foto ufficiali del test d'esame",
+    "license": "Usata con il permesso degli autori",
+    "original": "Xerocomus subtomentosus 1.jpg",
+    "file": "photos/xerocomus-subtomentosus-1.jpg"
    }
   ]
  }

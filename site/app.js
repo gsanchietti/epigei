@@ -166,16 +166,11 @@ function examRunning() {
 
 function footer() {
   return el("footer", {},
-    "Domande tratte dall'Allegato B (domande 2024) del test abilitativo per la raccolta dei funghi epigei spontanei. ",
+    "Domande tratte dall'Allegato B (aggiornamento 2026) del test abilitativo della Regione Marche per la raccolta dei funghi epigei spontanei (L.R. 18/2022). ",
     "Strumento non ufficiale.",
     el("br"),
-    "Foto: ",
-    el("a", { href: "https://www2.muse.it/bresadola/galleria.asp", target: "_blank", rel: "noopener" }, "Gruppo Micologico «G. Bresadola» – MUSE"),
-    ", ",
-    el("a", { href: "https://universoalpino.com/", target: "_blank", rel: "noopener" }, "Universo alpino"),
-    " (per gentile concessione), ",
-    el("a", { href: "https://commons.wikimedia.org/", target: "_blank", rel: "noopener" }, "Wikimedia Commons"),
-    ".");
+    "Foto: quelle ufficiali della prova di riconoscimento (elenchi 2a, 2b e 2c), usate con il permesso degli autori, ",
+    "indicati sotto ogni foto.");
 }
 
 /* ---------- home ---------- */
@@ -285,7 +280,7 @@ const MODES = [
   { id: "foto", cls: "mode-photo", icon: CAMERA_SVG, title: "Allenamento rapido (con foto)",
     text: () => "Le domande ufficiali sulle singole specie, con la foto del fungo." },
   { id: "riconosci", cls: "mode-recognize", icon: EYE_SVG, title: "Riconosci il fungo",
-    text: () => `Guarda la foto e scegli la specie giusta tra tre. ${SPECIES.length} specie citate nel PDF.` },
+    text: () => `Guarda la foto e scegli la specie giusta tra tre. ${SPECIES.length} specie, con le foto ufficiali della prova di riconoscimento.` },
 ];
 
 function closeMenus() {
@@ -374,7 +369,7 @@ function renderHome() {
       svg(LANDSCAPE_SVG),
       el("div", { class: "hero-content" },
         el("h1", {}, "Quiz funghi epigei"),
-        el("p", {}, "Preparati al test di abilitazione per la raccolta dei funghi epigei spontanei."),
+        el("p", {}, "Preparati al test di abilitazione per la raccolta dei funghi epigei spontanei della Regione Marche."),
         el("ul", { class: "chips" },
           el("li", {}, el("strong", {}, String(QUESTIONS.length)), " domande"),
           el("li", {}, el("strong", {}, String(EXAM_MINUTES)), " minuti"),
@@ -570,18 +565,26 @@ function speciesLabel(sp) {
   return sp.common ? `${sp.name} (${sp.common})` : sp.name;
 }
 
+// The scientific name, with the current one when the official list uses an older one.
+function speciesName(sp) {
+  return sp.current ? `${sp.name} (= ${sp.current})` : sp.name;
+}
+
 // Find the species a question is about: a species named in the question text
 // (scientific or common name), otherwise the species of a single-species section.
 // Sections about a whole genus get no default photo: a photo of one species can
 // contradict a statement about others (e.g. a Suillus with a ring).
 const GENUS_SECTIONS = new Set(["RL", "Lg", "Sg", "Xb", "Ag", "Hy"]);
+// All species are indexed, with or without photos: a question about a species
+// without photos must get no photo, not the photo of another species it names.
 let SPECIES_BY_NAME = [];
 const TOPIC_SPECIES = {};
-function indexSpecies() {
+function indexSpecies(all) {
   SPECIES_BY_NAME = [];
-  for (const sp of SPECIES) {
+  for (const sp of all) {
     const common = sp.common ? sp.common.split(",").map((c) => c.trim()) : [];
-    for (const n of [sp.name, ...sp.aliases, ...common]) SPECIES_BY_NAME.push([n.toLowerCase(), sp]);
+    const names = [sp.name, ...(sp.current ? [sp.current] : []), ...sp.aliases, ...common];
+    for (const n of names) SPECIES_BY_NAME.push([n.toLowerCase(), sp]);
     if (sp.topic && !TOPIC_SPECIES[sp.topic]) TOPIC_SPECIES[sp.topic] = sp;
   }
   SPECIES_BY_NAME.sort((a, b) => b[0].length - a[0].length);
@@ -589,8 +592,10 @@ function indexSpecies() {
 function speciesForQuestion(q) {
   const text = q.text.toLowerCase();
   if (text.includes("var.")) return null; // about a variety we have no photo of
-  for (const [n, sp] of SPECIES_BY_NAME) if (text.includes(n)) return sp;
-  return GENUS_SECTIONS.has(q.topic) ? null : TOPIC_SPECIES[q.topic] || null;
+  for (const [n, sp] of SPECIES_BY_NAME) if (text.includes(n)) return sp.photos.length ? sp : null;
+  if (GENUS_SECTIONS.has(q.topic)) return null;
+  const sp = TOPIC_SPECIES[q.topic];
+  return sp && sp.photos.length ? sp : null;
 }
 
 function questionItem(q) {
@@ -677,16 +682,13 @@ function startPractice(mode) {
 function photoFigure(photo) {
   return el("figure", { class: "photo" },
     el("img", { src: photo.file, alt: "Foto del fungo da riconoscere", loading: "eager", decoding: "async" }),
-    el("figcaption", {},
-      "Foto: ", photo.author, " · ",
-      el("a", { href: photo.url, target: "_blank", rel: "noopener" }, photo.source + " ↗")));
+    el("figcaption", {}, "Foto: ", photo.author, " · ", photo.source));
 }
 
-function speciesReveal(sp, photo) {
+function speciesReveal(sp) {
   return el("div", { class: "reveal" },
-    el("div", { class: "reveal-name" }, "Nella foto: ", el("em", {}, sp.name), sp.common ? ` · ${sp.common}` : ""),
-    el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null),
-    el("a", { href: photo.url, target: "_blank", rel: "noopener" }, `Scheda sul sito ${photo.source} ↗`));
+    el("div", { class: "reveal-name" }, "Nella foto: ", el("em", {}, speciesName(sp)), sp.common ? ` · ${sp.common}` : ""),
+    el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null));
 }
 
 function preload(item) {
@@ -735,7 +737,7 @@ function renderPractice(mode) {
         });
         feedback.className = "feedback " + (right ? "ok" : "ko");
         feedback.textContent = right ? "Giusto!" : `Sbagliato. La risposta corretta è la ${LETTERS[item.answer]}.`;
-        if (item.species && item.photo) revealSlot.replaceChildren(speciesReveal(item.species, item.photo));
+        if (item.species && item.photo) revealSlot.replaceChildren(speciesReveal(item.species));
         next.hidden = false;
         next.focus({ preventScroll: true });
         next.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -871,8 +873,8 @@ Promise.all([getJSON("questions.json"), getJSON("answers.json"), getJSON("specie
     QUESTIONS = withAnswers(questions, answers);
     ALL_QUESTIONS = uniqueQuestions(QUESTIONS);
     loadProgress();
-    SPECIES = species.filter((sp) => sp.photos && sp.photos.length);
-    indexSpecies();
+    SPECIES = species.filter((sp) => sp.photos.length);
+    indexSpecies(species);
     route();
   })
   .catch(() => {

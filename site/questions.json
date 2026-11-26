@@ -1402,7 +1402,7 @@
   "topic": "B",
   "text": "Tricholoma bresadolanum ha:",
   "options": [
-   "cappello olivastrto, gambo liscio, sapore mite",
+   "cappello olivastro, gambo liscio, sapore mite",
    "cappello giallastro, gambo fibrilloso, sapore farinoso",
    "cappello grigio, gambo con squamette scure, sapore amaro e acre"
   ]
@@ -1468,7 +1468,7 @@
   "topic": "Be",
   "text": "I “porcini” del gruppo “edulis”:",
   "options": [
-   "hanno i tubuli sotto il capello",
+   "hanno i tubuli sotto il cappello",
    "da giovani hanno lamelle fittissime",
    "possono avere sia lamelle che tubuli ma sempre la carne bianca"
   ]
@@ -2647,7 +2647,7 @@
   "options": [
    "è completamente giallo e senza anello, volva o cortine",
    "si può confondere con l’Amanita caesarea",
-   "ha il gambo ed il centro del capello macchiati di azzurrognolo"
+   "ha il gambo ed il centro del cappello macchiati di azzurrognolo"
   ]
  },
  {
@@ -2808,7 +2808,7 @@
   "id": "Cr11",
   "group": "B",
   "topic": "Cr",
-  "text": "Del Craterelllus cornucupioides si consuma:",
+  "text": "Del Craterellus cornucupioides si consuma:",
   "options": [
    "il solo cappello",
    "il solo gambo",
@@ -2867,7 +2867,7 @@
   "options": [
    "non è un fungo ma un lichene",
    "è un Craterellus mortale",
-   "è il Carterellus cornucupioides"
+   "è il Craterellus cornucupioides"
   ]
  },
  {
@@ -3085,8 +3085,8 @@
   "topic": "Hr",
   "text": "L’Hydnum repandum è volgarmente chiamato:",
   "options": [
-   "stecherino dorato",
-   "stecherino bruno",
+   "steccherino dorato",
+   "steccherino bruno",
    "stecchino dei camosci"
   ]
  },
@@ -3094,7 +3094,7 @@
   "id": "Hr17",
   "group": "B",
   "topic": "Hr",
-  "text": "Lo “stecherino dorato” è il nome volgare di:",
+  "text": "Lo “steccherino dorato” è il nome volgare di:",
   "options": [
    "Russula aurata",
    "Amanita caesarea",
@@ -3107,7 +3107,7 @@
   "topic": "Mp",
   "text": "La Macrolepiota procera ha la forma di:",
   "options": [
-   "una mazza da tamburo nello primo stadio di crescita",
+   "una mazza da tamburo nel primo stadio di crescita",
    "un piccolo tamburo napoletano",
    "una tromba"
   ]
@@ -3361,7 +3361,7 @@
   "text": "I funghi del genere Lactarius:",
   "options": [
    "hanno il gambo a forma di mammella che secerne latice al tocco",
-   "secernano latice soprattutto alla frattura delle lamelle",
+   "secernono latice soprattutto alla frattura delle lamelle",
    "non presentano mai colorazioni di tonalità rossastra"
   ]
  },
@@ -3380,7 +3380,7 @@
   "id": "RL6",
   "group": "B",
   "topic": "RL",
-  "text": "I funghi del genere Lactarius commestibilii:",
+  "text": "I funghi del genere Lactarius commestibili:",
   "options": [
    "hanno il latice color carota o sangue",
    "hanno le lamelle rossastre",
@@ -3648,7 +3648,7 @@
   "options": [
    "dalla caratteristica squamettatura del gambo",
    "dal particolare tipo di anello",
-   "dalle lamelle lunghe lamelle nerastre"
+   "dalle lunghe lamelle nerastre"
   ]
  },
  {
@@ -3988,7 +3988,7 @@
   "text": "Xerocomus si può confondere:",
   "options": [
    "con funghi a tubuli",
-   "un funghi a lamelle",
+   "con funghi a lamelle",
    "con funghi ramificati"
   ]
  },
@@ -4032,7 +4032,7 @@
   "text": "Lo Xerocomus si può confondere:",
   "options": [
    "con le Amanita",
-   "Con i Catharellus",
+   "Con i Cantharellus",
    "con altre Boletacee"
   ]
  },
@@ -4425,7 +4425,7 @@
   "id": "Ca1",
   "group": "B",
   "topic": "Ca",
-  "text": "Calocybe gambosa(=Tricholoma georgii)si caratterizza per:",
+  "text": "Calocybe gambosa(=Tricholoma georgii) si caratterizza per:",
   "options": [
    "lamelle fitte biancastre, carne bianca con intenso odore e sapore di farina, crescita primaverile",
    "lamelle spesse e spaziate gialle poi rosa, carne biancastra con odore di farina, crescita autunnale",
@@ -4559,8 +4559,8 @@
   "topic": "Cl",
   "text": "Cyclocybe aegerita(=Agrocybe aegerita) è un fungo:",
   "options": [
-   "cespitoso, non ha un anello e una sporta marrone",
-   "cespitoso, ha un anello e una sporta bianca",
+   "cespitoso, non ha un anello e una sporata marrone",
+   "cespitoso, ha un anello e una sporata bianca",
    "cespitoso, ha un anello e una sporata marrone"
   ]
  },
@@ -4802,7 +4802,7 @@
   "text": "Il Cantharellus cibarius può essere scambiato con:",
   "options": [
    "Russula aurea",
-   "Amanita caersarea",
+   "Amanita caesarea",
    "Omphalotus olearius"
   ]
  },
@@ -5052,7 +5052,7 @@
   "id": "C30",
   "group": "C",
   "topic": "C",
-  "text": "In caso di sospetta intossicazioni da funghi l’intervento dell’Ispettore Micologo, chiamato dal Pronto Soccorso, si limita a:",
+  "text": "In caso di sospetta intossicazione da funghi l’intervento dell’Ispettore Micologo, chiamato dal Pronto Soccorso, si limita a:",
   "options": [
    "verificare se l’intossicato è in possesso di idonei documenti per la raccolta dei funghi",
    "fornire consulenza ai Sanitari al fine d’individuare la o le specie fungine coinvolte nell’intossicazione escludendo tra esse la presenza di specie tossiche/velenose mortali",
@@ -5109,7 +5109,7 @@
   "topic": "C",
   "text": "All’Ispettorato Micologico come vanno consegnati i funghi che vanno sottoposti a visita per l’ottenimento della certificazione di commestibilità:",
   "options": [
-   "posti all’intero di un contenitore areato e coperti con un telo",
+   "posti all’interno di un contenitore areato e coperti con un telo",
    "riposti alla rinfusa in uno scatolone",
    "posti all’interno di un sacchetto per alimenti di nylon"
   ]
@@ -5120,7 +5120,7 @@
   "topic": "C",
   "text": "Quali sono le operazioni principali che svolge l’Ispettore Micologo in caso di chiamata in seguito di una sospetta intossicazione da funghi:",
   "options": [
-   "svolge indagini al fine di individuare le persone coinvolti nell’episodio d’intossicazione, visiona l’eventuale materiale fungino (sia crudo che cotto) al fine del riconoscimento delle specie coinvolte, dispone accertamenti microscopici e tossicologici e comunica le proprie risultanze al personale Sanitario",
+   "svolge indagini al fine di individuare le persone coinvolte nell’episodio d’intossicazione, visiona l’eventuale materiale fungino (sia crudo che cotto) al fine del riconoscimento delle specie coinvolte, dispone accertamenti microscopici e tossicologici e comunica le proprie risultanze al personale Sanitario",
    "richiede all’intossicato copia dell’abilitazione alla raccolta (tesserino) e titolo per la raccolta (ricevuta di pagamento) in corso di validità",
    "si informa dell’esatto percorso svolto dal raccoglitore e dal quantitativo di prodotto raccolto"
   ]
@@ -5671,7 +5671,7 @@
   "text": "E’ prevista la vigilanza sul rispetto delle norme della legge regionale 18/2022 :",
   "options": [
    "no non è prevista",
-   "si è prevista solo d parte degli enti competenti",
+   "si è prevista solo da parte degli enti competenti",
    "si è prevista ed è esercitata dai soggetti di cui all'articolo 11 del d.p.r. 376/1995"
   ]
  },

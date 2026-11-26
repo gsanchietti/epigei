@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Extract quiz questions and correct answers from domande2024.pdf.
+"""Extract quiz questions and correct answers from domande2026.pdf.
 
 Usage:
-    python3 tools/extract_questions.py domande2024.pdf site/questions.json site/answers.json
+    python3 tools/extract_questions.py domande2026.pdf site/questions.json site/answers.json
 
 Writes the questions (without answers) to the first JSON file and the answer
 key to the second, as {"A1": "B", ...}: one letter per question id, as printed
@@ -25,10 +25,42 @@ Q_RE = re.compile(r"^(" + "|".join(PREFIXES) + r")(\d+)\s*\.?\s*(.*)$", re.I)
 CANON = {p.lower(): p for p in PREFIXES}
 OPT_RE = re.compile(r"^([A-D])(?:\s*\.\s*|\s+)(.*)$")
 
+# Typos printed in the PDF itself, fixed after parsing: (question id, old, new).
+# `old` is replaced wherever it occurs in the question text and options, and the
+# script fails if it is not found any more (PDF or parser changed: review the fix).
+# Only plain misspellings that leave the meaning alone belong here. Accents,
+# capitals and wording stay as printed, and so do the species-name variants
+# listed as aliases in tools/species.tsv (the app matches on them).
+TEXT_FIXES = [
+    ("B74", "olivastrto", "olivastro"),
+    ("Be3", "sotto il capello", "sotto il cappello"),
+    ("Cc25", "centro del capello", "centro del cappello"),
+    ("Cr11", "Craterelllus", "Craterellus"),
+    ("Cr16", "Carterellus", "Craterellus"),
+    ("Hr16", "stecherino", "steccherino"),
+    ("Hr17", "stecherino", "steccherino"),
+    ("Mp1", "nello primo stadio", "nel primo stadio"),
+    ("RL4", "secernano", "secernono"),
+    ("RL6", "commestibilii", "commestibili"),
+    ("Lg14", "dalle lamelle lunghe lamelle", "dalle lunghe lamelle"),
+    ("Xb9", "un funghi a lamelle", "con funghi a lamelle"),
+    ("Xb13", "Catharellus", "Cantharellus"),
+    ("Ca1", "georgii)si", "georgii) si"),
+    ("Cl1", "una sporta", "una sporata"),  # spore print, in two options
+    ("C7", "caersarea", "caesarea"),
+    ("C30", "sospetta intossicazioni", "sospetta intossicazione"),
+    ("C35", "all’intero di un contenitore", "all’interno di un contenitore"),
+    ("C36", "le persone coinvolti", "le persone coinvolte"),
+    ("E6", "solo d parte", "solo da parte"),
+]
+
 
 def pdftotext(path, layout):
     args = ["pdftotext"] + (["-layout"] if layout else []) + [path, "-"]
-    return subprocess.run(args, check=True, capture_output=True, text=True).stdout
+    text = subprocess.run(args, check=True, capture_output=True, text=True).stdout
+    # The 2026 edition prints "Agg.to 2026" in every page footer. Blank it out
+    # (same width, so layout columns stay put): "Agg" would read as an "Ag" grid label.
+    return re.sub(r"Agg\.to \d{4}", lambda m: " " * len(m.group()), text)
 
 
 def parse_questions(text):
@@ -128,6 +160,21 @@ def parse_grids(text):
     return answers
 
 
+def apply_text_fixes(result):
+    """Apply TEXT_FIXES in place. Return a problem for each fix that did not match."""
+    by_id = {q["id"]: q for q in result}
+    problems = []
+    for qid, old, new in TEXT_FIXES:
+        q = by_id.get(qid)
+        fields = [q["text"]] + q["options"] if q else []
+        if not any(old in f for f in fields):
+            problems.append(f"text fix for {qid} does not match any more: {old!r}")
+            continue
+        q["text"] = q["text"].replace(old, new)
+        q["options"] = [o.replace(old, new) for o in q["options"]]
+    return problems
+
+
 def main(pdf, out_questions, out_answers):
     questions = parse_questions(pdftotext(pdf, layout=False))
     answers = parse_grids(pdftotext(pdf, layout=True))
@@ -137,7 +184,7 @@ def main(pdf, out_questions, out_answers):
     key = {}
     for q in questions:
         if q["id"] in seen:
-            # The PDF prints Cc8 twice; the answer grid only covers the first.
+            # The 2024 edition printed Cc8 twice; the grid only covers the first.
             print(f"skipping duplicate {q['id']}: {q['text']}", file=sys.stderr)
             continue
         seen.add(q["id"])
@@ -159,6 +206,7 @@ def main(pdf, out_questions, out_answers):
     for k in answers:
         if k not in seen:
             problems.append(f"answer {k} has no question")
+    problems += apply_text_fixes(result)
     counts = {}
     for q in result:
         counts[q["topic"]] = counts.get(q["topic"], 0) + 1
