@@ -513,3 +513,4 @@ dialog.drawer::backdrop { background: rgba(0, 0, 0, 0.6); }
 .drawer-foot { display: grid; gap: 8px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); }
 .drawer-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem; color: var(--muted); }
 .drawer-count { font-weight: 700; color: #2b2420; font-variant-numeric: tabular-nums; }
+main[data-view="gallery"] .gallery-source { margin: 20px 0 0; }

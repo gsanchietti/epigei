@@ -828,7 +828,7 @@ function renderAllDone(mode) {
 
 // One card per species with photos, showing its first photo; tapping the photo
 // opens the drawer. When every photo has the same source, it is shown once at
-// the top of the page (sharedSource) and the caption keeps only the author.
+// the end of the page (sharedSource) and the caption keeps only the author.
 function galleryCard(sp, sharedSource) {
   const photo = sp.photos[0];
   const credit = photo.source === sharedSource ? `Foto: ${photo.author}` : `Foto: ${photo.author} · ${photo.source}`;
@@ -957,10 +957,10 @@ function renderGallery() {
       count,
       modesMenu()),
     el("p", { class: "disclaimer" },
-      sharedSource ? `${sharedSource}, usate con il permesso degli autori, indicati sotto ogni foto. ` : null,
       "Tocca una foto per ingrandirla e vedere le altre. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
     el("div", { class: "gallery-filter", role: "group", "aria-label": "Mostra" }, buttons),
     el("div", { class: "gallery" }, cards.map(([, card]) => card)),
+    sharedSource ? el("p", { class: "disclaimer gallery-source" }, `${sharedSource}, con gli autori indicati sotto ogni foto.`) : null,
     footer());
   window.scrollTo(0, 0);
 }
