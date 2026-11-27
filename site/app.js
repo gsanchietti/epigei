@@ -866,12 +866,18 @@ function openDrawer(sp) {
     counter.textContent = `${index + 1}/${sp.photos.length}`;
     credit.textContent = `Foto: ${photo.author} · ${photo.source}`;
     if (several) new Image().src = sp.photos[(index + 1) % sp.photos.length].file;
+    zoom.reset(false);
   };
   const arrow = (cls, label, path, step) =>
     el("button", { type: "button", class: "drawer-arrow " + cls, "aria-label": label, onclick: () => go(step) },
       svg(`<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`));
 
-  let touchX = null;
+  const box = el("div", { class: "drawer-photo" },
+    img,
+    several ? arrow("prev", "Foto precedente", "M15 5l-7 7 7 7", -1) : null,
+    several ? arrow("next", "Foto successiva", "M9 5l7 7-7 7", 1) : null);
+  const zoom = photoZoom(box, img, several ? go : null);
+
   const dialog = el("dialog", {
     class: "drawer",
     "aria-label": sp.name,
@@ -888,25 +894,112 @@ function openDrawer(sp) {
         sp.current ? el("div", { class: "gallery-current" }, "oggi ", el("em", {}, sp.current)) : null,
         sp.common ? el("div", { class: "gallery-common" }, sp.common) : null),
       el("button", { type: "button", class: "drawer-close", "aria-label": "Chiudi", onclick: () => dialog.close() }, "×")),
-    el("div", {
-      class: "drawer-photo",
-      ontouchstart: (e) => { touchX = e.changedTouches[0].clientX; },
-      ontouchend: (e) => {
-        if (touchX === null || !several) return;
-        const dx = e.changedTouches[0].clientX - touchX;
-        touchX = null;
-        if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
-      },
-    },
-      img,
-      several ? arrow("prev", "Foto precedente", "M15 5l-7 7 7 7", -1) : null,
-      several ? arrow("next", "Foto successiva", "M9 5l7 7-7 7", 1) : null),
+    box,
     el("div", { class: "drawer-foot" },
       el("div", { class: "drawer-meta" }, several ? counter : null, credit),
       el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null)));
   go(0);
   document.body.append(dialog);
   dialog.showModal();
+}
+
+// Pinch to zoom the photo only, drag to move it when zoomed, double tap (or
+// double click) to zoom in or back out. A horizontal swipe calls swipe(step)
+// to change photo, but only when the photo is not zoomed. The photo box has
+// touch-action: none, so the browser leaves these gestures to us.
+function photoZoom(box, img, swipe) {
+  const MAX = 4;
+  const pointers = new Map(); // pointerId -> {x, y}
+  let scale = 1, tx = 0, ty = 0;
+  let start = null; // gesture start: pointer positions, scale and offset
+  let pinched = false; // the current gesture used two fingers: no swipe, no tap
+  let lastTap = 0;
+
+  const apply = () => { img.style.transform = scale === 1 ? "" : `translate(${tx}px, ${ty}px) scale(${scale})`; };
+  // Keep the zoomed photo covering the box: no empty band at the edges.
+  const clamp = () => {
+    const w = box.clientWidth, h = box.clientHeight;
+    const ratio = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : w / h;
+    const pw = Math.min(w, h * ratio), ph = Math.min(h, w / ratio); // photo size inside the box (object-fit: contain)
+    const mx = Math.max(0, (pw * scale - w) / 2), my = Math.max(0, (ph * scale - h) / 2);
+    tx = Math.min(mx, Math.max(-mx, tx));
+    ty = Math.min(my, Math.max(-my, ty));
+  };
+  // Set the scale keeping the photo point that was under (ax, ay) at the
+  // gesture start under (bx, by) now. Points are relative to the box center.
+  const zoomAt = (s, ax, ay, bx, by, s0, tx0, ty0) => {
+    scale = Math.min(MAX, Math.max(1, s));
+    tx = bx - (scale * (ax - tx0)) / s0;
+    ty = by - (scale * (ay - ty0)) / s0;
+    clamp();
+    apply();
+  };
+  const center = (p) => {
+    const r = box.getBoundingClientRect();
+    return { x: p.x - r.left - r.width / 2, y: p.y - r.top - r.height / 2 };
+  };
+  const begin = () => {
+    const pts = [...pointers.values()];
+    start = { pts: pts.map((p) => ({ ...p })), scale, tx, ty, time: Date.now() };
+    if (pts.length === 2) pinched = true;
+  };
+  const reset = (animate = true) => {
+    img.classList.toggle("zoom-anim", animate);
+    scale = 1; tx = 0; ty = 0;
+    apply();
+  };
+
+  box.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("button") || pointers.size >= 2) return;
+    e.preventDefault(); // no native image drag with the mouse
+    box.setPointerCapture(e.pointerId);
+    img.classList.remove("zoom-anim");
+    if (pointers.size === 0) pinched = false;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    begin();
+  });
+  box.addEventListener("pointermove", (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const pts = [...pointers.values()];
+    if (pts.length === 2 && start.pts.length === 2) {
+      const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y) || 1;
+      const mid = (a, b) => center({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+      const m0 = mid(...start.pts), m1 = mid(...pts);
+      zoomAt(start.scale * dist(...pts) / dist(...start.pts), m0.x, m0.y, m1.x, m1.y, start.scale, start.tx, start.ty);
+    } else if (pts.length === 1 && scale > 1) {
+      tx = start.tx + pts[0].x - start.pts[0].x;
+      ty = start.ty + pts[0].y - start.pts[0].y;
+      clamp();
+      apply();
+    }
+  });
+  const end = (e) => {
+    if (!pointers.has(e.pointerId)) return;
+    const p0 = start.pts[0];
+    pointers.delete(e.pointerId);
+    if (pointers.size > 0) { begin(); return; } // one finger left: keep moving with it
+    if (scale < 1.1) reset();
+    if (pinched || e.type === "pointercancel") return;
+    const dx = e.clientX - p0.x, dy = e.clientY - p0.y;
+    if (Math.hypot(dx, dy) < 10) { // a tap
+      const now = Date.now();
+      if (now - lastTap < 300) {
+        lastTap = 0;
+        if (scale > 1) reset();
+        else {
+          img.classList.add("zoom-anim");
+          const c = center({ x: e.clientX, y: e.clientY });
+          zoomAt(2.5, c.x, c.y, 0, 0, 1, 0, 0); // bring the tapped point to the middle
+        }
+      } else lastTap = now;
+    } else if (swipe && start.scale === 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+      swipe(dx < 0 ? 1 : -1);
+    }
+  };
+  box.addEventListener("pointerup", end);
+  box.addEventListener("pointercancel", end);
+  return { reset };
 }
 
 function closeDrawer() {

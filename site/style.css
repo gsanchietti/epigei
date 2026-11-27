@@ -491,8 +491,10 @@ dialog.drawer::backdrop { background: rgba(0, 0, 0, 0.6); }
   background: #f3efe9;
   box-shadow: none;
 }
-.drawer-photo { position: relative; flex: 1; min-height: 0; background: #1d1a17; touch-action: pan-y; }
-.drawer-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.drawer-photo { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #1d1a17; touch-action: none; }
+.drawer-photo img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.drawer-photo img.zoom-anim { transition: transform 0.2s ease-out; }
+@media (prefers-reduced-motion: reduce) { .drawer-photo img.zoom-anim { transition: none; } }
 .drawer-arrow, .drawer-arrow:hover, .drawer-arrow:focus {
   position: absolute;
   top: 50%;
