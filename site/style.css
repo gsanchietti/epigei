@@ -388,3 +388,49 @@ main[data-view="exam"] .topbar .progress { white-space: nowrap; }
   .topbar-end { gap: 4px; }
 }
 @media (max-width: 340px) { main[data-view="exam"] .topbar .progress { white-space: normal; } }
+
+/* Species gallery */
+.mode-gallery .mode-icon { background: #b07d2b; }
+main[data-view="gallery"] .topbar {
+  background: rgba(247, 243, 238, 0.8);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+main[data-view="gallery"] .disclaimer {
+  margin: 0 0 16px;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 10px;
+  padding: 6px 10px;
+  color: #4a3f37;
+}
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.gallery-card { margin: 0; overflow: hidden; display: flex; flex-direction: column; }
+.gallery-card > section { padding: 12px 14px 14px; display: grid; gap: 4px; justify-items: start; }
+.gallery-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #1d1a17;
+  aspect-ratio: 4 / 3;
+}
+button.gallery-photo { cursor: pointer; }
+.gallery-photo img { display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; }
+.gallery-count {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+}
+.gallery-name { font-size: 1.05rem; font-weight: 600; }
+.gallery-current { font-size: 0.85rem; color: var(--muted); }
+.gallery-common { color: #3f6b45; font-weight: 600; }
+.gallery-card .badge { margin-top: 4px; }

@@ -260,6 +260,11 @@ const LIST_SVG = `
   <path d="M10 6h10M10 12h10M10 18h10M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11"/><circle cx="5" cy="18" r="1.5"/>
 </svg>`;
 
+const GRID_SVG = `
+<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+</svg>`;
+
 const KEBAB_SVG = `
 <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
   <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
@@ -281,6 +286,8 @@ const MODES = [
     text: () => "Le domande ufficiali sulle singole specie, con la foto del fungo." },
   { id: "riconosci", cls: "mode-recognize", icon: EYE_SVG, title: "Riconosci il fungo",
     text: () => `Guarda la foto e scegli la specie giusta tra tre. ${SPECIES.length} specie, con le foto ufficiali della prova di riconoscimento.` },
+  { id: "galleria", cls: "mode-gallery", icon: GRID_SVG, title: "Galleria delle specie",
+    text: () => `Le ${SPECIES.length} specie della prova di riconoscimento, con nome e foto.` },
 ];
 
 function closeMenus() {
@@ -817,6 +824,56 @@ function renderAllDone(mode) {
   window.scrollTo(0, 0);
 }
 
+/* ---------- gallery ---------- */
+
+// One card per species with photos; tapping the photo shows the next one.
+function galleryCard(sp) {
+  let index = 0;
+  const img = el("img", { alt: speciesLabel(sp), loading: "lazy", decoding: "async" });
+  const credit = el("figcaption");
+  const counter = el("span", { class: "gallery-count" });
+  const draw = () => {
+    const photo = sp.photos[index];
+    img.src = photo.file;
+    credit.textContent = `Foto: ${photo.author} · ${photo.source}`;
+    counter.textContent = `${index + 1}/${sp.photos.length}`;
+  };
+  draw();
+  const several = sp.photos.length > 1;
+  const media = several
+    ? el("button", {
+        type: "button",
+        class: "gallery-photo",
+        "aria-label": `Foto successiva di ${sp.name}`,
+        onclick: () => { index = (index + 1) % sp.photos.length; draw(); },
+      }, img, counter)
+    : el("div", { class: "gallery-photo" }, img);
+  return el("article", { class: "card gallery-card" },
+    el("figure", { class: "photo" }, media, credit),
+    el("section", {},
+      el("div", { class: "gallery-name" }, el("em", {}, sp.name)),
+      sp.current ? el("div", { class: "gallery-current" }, "oggi ", el("em", {}, sp.current)) : null,
+      sp.common ? el("div", { class: "gallery-common" }, sp.common) : null,
+      edibilityBadge(sp)));
+}
+
+function renderGallery() {
+  stopTimer();
+  app.dataset.view = "gallery";
+  const sorted = SPECIES.slice().sort((a, b) => a.name.localeCompare(b.name));
+  show(
+    svg(LANDSCAPE_SVG.replace('class="hero-bg"', 'class="page-bg"')),
+    el("div", { class: "topbar" },
+      homeButton("Home"),
+      el("span", { class: "progress" }, `${SPECIES.length} specie`),
+      modesMenu()),
+    el("p", { class: "disclaimer" },
+      "Tocca una foto per vedere la successiva. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
+    el("div", { class: "gallery" }, sorted.map(galleryCard)),
+    footer());
+  window.scrollTo(0, 0);
+}
+
 /* ---------- routing ---------- */
 
 let currentRoute = null;
@@ -836,6 +893,8 @@ async function route() {
   if (target === "esame") {
     if (!exam || exam.finished) startExam();
     else renderExam();
+  } else if (target === "galleria") {
+    renderGallery();
   } else if (PRACTICE_MODES[target]) {
     if (!practice[target]) startPractice(target);
     else renderPractice(target);

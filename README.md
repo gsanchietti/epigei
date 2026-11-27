@@ -13,6 +13,7 @@ Il menu ⋮ in alto a destra porta a qualsiasi modalità senza tornare alla home
 - **Provale tutte**: tutte le domande, in ordine casuale e senza ripetizioni (le domande stampate due volte nel PDF compaiono una volta sola). Il browser ricorda quelle già fatte (in `localStorage`), quindi si può riprendere da dove si era rimasti. Alla fine si possono riprovare solo le sbagliate o ricominciare da capo.
 - **Riconosci il fungo**: una foto e tre nomi di specie, scegli quello giusto. Dopo la risposta mostra il nome, il nome comune e se la specie è commestibile, sospetta, tossica o mortale. Le specie sono quelle degli elenchi ufficiali 2a (velenose mortali), 2b (tossiche) e 2c (commestibili), le stesse della prova di riconoscimento all'esame. Il nome è quello dell'elenco ufficiale; se oggi la specie ha un altro nome, compare accanto.
 - **Allenamento rapido (con foto)**: le domande ufficiali che riguardano una specie precisa, con la foto di quella specie.
+- **Galleria delle specie**: tutte le specie della prova di riconoscimento in ordine alfabetico, ognuna con foto, nome scientifico, nome comune e commestibilità. Tocca la foto per vedere le altre foto della stessa specie.
 
 ## Struttura
 
