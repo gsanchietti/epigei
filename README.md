@@ -25,7 +25,7 @@ Il menu ⋮ in alto a destra porta a qualsiasi modalità senza tornare alla home
 
 ## Foto e fonti
 
-Tutte le foto sono quelle ufficiali della prova di riconoscimento, divise negli elenchi 2a, 2b e 2c, e sono usate con il permesso degli autori.
+Tutte le foto sono quelle ufficiali della prova di riconoscimento, divise negli elenchi 2a, 2b e 2c.
 Sotto ogni foto c'è il nome dell'autore, lo stesso stampato sulla foto.
 Le foto non sono coperte dalla licenza del codice.
 

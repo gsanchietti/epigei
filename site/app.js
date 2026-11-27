@@ -169,7 +169,7 @@ function footer() {
     "Domande tratte dall'Allegato B (aggiornamento 2026) del test abilitativo della Regione Marche per la raccolta dei funghi epigei spontanei (L.R. 18/2022). ",
     "Strumento non ufficiale.",
     el("br"),
-    "Foto: quelle ufficiali della prova di riconoscimento (elenchi 2a, 2b e 2c), usate con il permesso degli autori, ",
+    "Foto tratte della prova di riconoscimento (elenchi 2a, 2b e 2c). Gli autori sono ",
     "indicati sotto ogni foto.");
 }
 
