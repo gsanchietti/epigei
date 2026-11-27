@@ -561,7 +561,7 @@ const EDIBILITY_LABELS = {
   "non commestibile": "Non commestibile",
   sospetto: "Sospetto",
   tossico: "Tossico",
-  mortale: "Velenoso mortale",
+  mortale: "Velenoso",
 };
 
 function edibilityBadge(sp) {
@@ -826,30 +826,23 @@ function renderAllDone(mode) {
 
 /* ---------- gallery ---------- */
 
-// One card per species with photos; tapping the photo shows the next one.
-function galleryCard(sp) {
-  let index = 0;
-  const img = el("img", { alt: speciesLabel(sp), loading: "lazy", decoding: "async" });
-  const credit = el("figcaption");
-  const counter = el("span", { class: "gallery-count" });
-  const draw = () => {
-    const photo = sp.photos[index];
-    img.src = photo.file;
-    credit.textContent = `Foto: ${photo.author} · ${photo.source}`;
-    counter.textContent = `${index + 1}/${sp.photos.length}`;
-  };
-  draw();
-  const several = sp.photos.length > 1;
-  const media = several
-    ? el("button", {
+// One card per species with photos, showing its first photo; tapping the photo
+// opens the drawer. When every photo has the same source, it is shown once at
+// the top of the page (sharedSource) and the caption keeps only the author.
+function galleryCard(sp, sharedSource) {
+  const photo = sp.photos[0];
+  const credit = photo.source === sharedSource ? `Foto: ${photo.author}` : `Foto: ${photo.author} · ${photo.source}`;
+  return el("article", { class: "card gallery-card" },
+    el("figure", { class: "photo" },
+      el("button", {
         type: "button",
         class: "gallery-photo",
-        "aria-label": `Foto successiva di ${sp.name}`,
-        onclick: () => { index = (index + 1) % sp.photos.length; draw(); },
-      }, img, counter)
-    : el("div", { class: "gallery-photo" }, img);
-  return el("article", { class: "card gallery-card" },
-    el("figure", { class: "photo" }, media, credit),
+        "aria-label": `Ingrandisci le foto di ${sp.name}`,
+        onclick: () => openDrawer(sp),
+      },
+        el("img", { src: photo.file, alt: speciesLabel(sp), loading: "lazy", decoding: "async" }),
+        el("span", { class: "gallery-count" }, sp.photos.length > 1 ? `1/${sp.photos.length}` : "1 foto")),
+      el("figcaption", {}, credit)),
     el("section", {},
       el("div", { class: "gallery-name" }, el("em", {}, sp.name)),
       sp.current ? el("div", { class: "gallery-current" }, "oggi ", el("em", {}, sp.current)) : null,
@@ -857,19 +850,117 @@ function galleryCard(sp) {
       edibilityBadge(sp)));
 }
 
+// Big bottom drawer with every photo of a species. The drawer covers the page
+// note with the source, so each photo here shows its full credit.
+function openDrawer(sp) {
+  closeDrawer();
+  let index = 0;
+  const img = el("img", { alt: speciesLabel(sp), decoding: "async" });
+  const counter = el("span", { class: "drawer-count" });
+  const credit = el("span", { class: "drawer-credit" });
+  const several = sp.photos.length > 1;
+  const go = (step) => {
+    index = (index + step + sp.photos.length) % sp.photos.length;
+    const photo = sp.photos[index];
+    img.src = photo.file;
+    counter.textContent = `${index + 1}/${sp.photos.length}`;
+    credit.textContent = `Foto: ${photo.author} · ${photo.source}`;
+    if (several) new Image().src = sp.photos[(index + 1) % sp.photos.length].file;
+  };
+  const arrow = (cls, label, path, step) =>
+    el("button", { type: "button", class: "drawer-arrow " + cls, "aria-label": label, onclick: () => go(step) },
+      svg(`<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${path}"/></svg>`));
+
+  let touchX = null;
+  const dialog = el("dialog", {
+    class: "drawer",
+    "aria-label": sp.name,
+    onclick: (e) => { if (e.target === dialog) dialog.close(); }, // tap on the backdrop
+    onkeydown: (e) => {
+      if (several && e.key === "ArrowLeft") go(-1);
+      if (several && e.key === "ArrowRight") go(1);
+    },
+    onclose: () => dialog.remove(),
+  },
+    el("div", { class: "drawer-head" },
+      el("div", { class: "drawer-title" },
+        el("div", { class: "gallery-name" }, el("em", {}, sp.name)),
+        sp.current ? el("div", { class: "gallery-current" }, "oggi ", el("em", {}, sp.current)) : null,
+        sp.common ? el("div", { class: "gallery-common" }, sp.common) : null),
+      el("button", { type: "button", class: "drawer-close", "aria-label": "Chiudi", onclick: () => dialog.close() }, "×")),
+    el("div", {
+      class: "drawer-photo",
+      ontouchstart: (e) => { touchX = e.changedTouches[0].clientX; },
+      ontouchend: (e) => {
+        if (touchX === null || !several) return;
+        const dx = e.changedTouches[0].clientX - touchX;
+        touchX = null;
+        if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+      },
+    },
+      img,
+      several ? arrow("prev", "Foto precedente", "M15 5l-7 7 7 7", -1) : null,
+      several ? arrow("next", "Foto successiva", "M9 5l7 7-7 7", 1) : null),
+    el("div", { class: "drawer-foot" },
+      el("div", { class: "drawer-meta" }, several ? counter : null, credit),
+      el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null)));
+  go(0);
+  document.body.append(dialog);
+  dialog.showModal();
+}
+
+function closeDrawer() {
+  for (const d of document.querySelectorAll("dialog.drawer")) d.close();
+}
+
+// Edibility filter of the gallery; kept while the page is open.
+const GALLERY_FILTERS = [
+  { id: "", label: "Tutte" },
+  { id: "commestibile", label: "Commestibili" },
+  { id: "tossico", label: "Tossici" },
+  { id: "mortale", label: "Velenosi" },
+];
+let galleryFilter = "";
+
 function renderGallery() {
   stopTimer();
   app.dataset.view = "gallery";
   const sorted = SPECIES.slice().sort((a, b) => a.name.localeCompare(b.name));
+  const sources = new Set(SPECIES.flatMap((sp) => sp.photos.map((p) => p.source)));
+  const sharedSource = sources.size === 1 ? [...sources][0] : null;
+  const cards = sorted.map((sp) => [sp, galleryCard(sp, sharedSource)]);
+  const count = el("span", { class: "progress" });
+
+  const filters = GALLERY_FILTERS
+    .map((f) => ({ ...f, n: f.id ? SPECIES.filter((sp) => sp.edibility === f.id).length : SPECIES.length }))
+    .filter((f) => f.n > 0);
+  const buttons = filters.map((f) =>
+    el("button", {
+      type: "button",
+      onclick: () => { galleryFilter = f.id; apply(); },
+    }, `${f.label} (${f.n})`));
+  const apply = () => {
+    let shown = 0;
+    for (const [sp, card] of cards) {
+      card.hidden = Boolean(galleryFilter) && sp.edibility !== galleryFilter;
+      if (!card.hidden) shown++;
+    }
+    filters.forEach((f, i) => buttons[i].setAttribute("aria-pressed", String(f.id === galleryFilter)));
+    count.textContent = `${shown} specie`;
+  };
+  apply();
+
   show(
     svg(LANDSCAPE_SVG.replace('class="hero-bg"', 'class="page-bg"')),
     el("div", { class: "topbar" },
       homeButton("Home"),
-      el("span", { class: "progress" }, `${SPECIES.length} specie`),
+      count,
       modesMenu()),
     el("p", { class: "disclaimer" },
-      "Tocca una foto per vedere la successiva. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
-    el("div", { class: "gallery" }, sorted.map(galleryCard)),
+      sharedSource ? `${sharedSource}, usate con il permesso degli autori, indicati sotto ogni foto. ` : null,
+      "Tocca una foto per ingrandirla e vedere le altre. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
+    el("div", { class: "gallery-filter", role: "group", "aria-label": "Mostra" }, buttons),
+    el("div", { class: "gallery" }, cards.map(([, card]) => card)),
     footer());
   window.scrollTo(0, 0);
 }
@@ -880,6 +971,7 @@ let currentRoute = null;
 
 async function route() {
   const target = location.hash.replace(/^#\/?/, "");
+  closeDrawer();
   if (currentRoute === "esame" && target !== "esame" && examRunning()) {
     const leave = await confirmDialog("Vuoi uscire? Il test in corso andrà perso.", "Esci");
     if (!leave) {

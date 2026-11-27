@@ -405,7 +405,7 @@ main[data-view="gallery"] .disclaimer {
 }
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .gallery-card { margin: 0; overflow: hidden; display: flex; flex-direction: column; }
-.gallery-card > section { padding: 12px 14px 14px; display: grid; gap: 4px; justify-items: start; }
+.gallery-card > section { flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px 14px 14px; }
 .gallery-photo {
   position: relative;
   display: block;
@@ -433,4 +433,83 @@ button.gallery-photo { cursor: pointer; }
 .gallery-name { font-size: 1.05rem; font-weight: 600; }
 .gallery-current { font-size: 0.85rem; color: var(--muted); }
 .gallery-common { color: #3f6b45; font-weight: 600; }
-.gallery-card .badge { margin-top: 4px; }
+/* The badge always sits on the last line, aligned across the row */
+.gallery-card .badge { margin-top: auto; }
+.gallery-card > section > div:last-of-type { margin-bottom: 8px; }
+.gallery-card[hidden] { display: none; }
+.gallery-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.gallery-filter button,
+.gallery-filter button:hover,
+.gallery-filter button:focus {
+  margin: 0;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  color: var(--brand);
+  background: #fff;
+  box-shadow: none;
+  font-weight: 600;
+  transition: none;
+}
+.gallery-filter button:hover { border-color: var(--brand); }
+.gallery-filter button[aria-pressed="true"] { color: #fff; background: var(--brand); border-color: var(--brand); }
+
+/* Gallery drawer: big bottom sheet with every photo of a species */
+body:has(dialog.drawer[open]) { overflow: hidden; }
+dialog.drawer {
+  position: fixed;
+  inset: auto 0 0;
+  width: 100%;
+  max-width: 1100px;
+  height: 94vh;
+  height: 94dvh;
+  max-height: none;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 20px 20px 0 0;
+  background: #fff;
+  overflow: hidden;
+}
+dialog.drawer[open] { display: flex; flex-direction: column; animation: drawer-up 0.25s ease-out; }
+dialog.drawer::backdrop { background: rgba(0, 0, 0, 0.6); }
+@keyframes drawer-up { from { transform: translateY(100%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { dialog.drawer[open] { animation: none; } }
+.drawer-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 14px 16px 10px; }
+.drawer-title { display: grid; gap: 2px; }
+.drawer-close, .drawer-close:hover, .drawer-close:focus {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: var(--brand);
+  background: #f3efe9;
+  box-shadow: none;
+}
+.drawer-photo { position: relative; flex: 1; min-height: 0; background: #1d1a17; touch-action: pan-y; }
+.drawer-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.drawer-arrow, .drawer-arrow:hover, .drawer-arrow:focus {
+  position: absolute;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  margin: -24px 0 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--brand);
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.drawer-arrow.prev { left: 10px; }
+.drawer-arrow.next { right: 10px; }
+.drawer-foot { display: grid; gap: 8px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); }
+.drawer-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem; color: var(--muted); }
+.drawer-count { font-weight: 700; color: #2b2420; font-variant-numeric: tabular-nums; }

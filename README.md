@@ -11,9 +11,9 @@ Il menu ⋮ in alto a destra porta a qualsiasi modalità senza tornare alla home
 - **Simulazione esame**: 30 domande a caso, 30 minuti. Si supera con al massimo 3 errori; le domande senza risposta contano come errori. Alla fine mostra il risultato e la correzione.
 - **Allenamento rapido**: una domanda a caso alla volta, con la risposta giusta mostrata subito. Dopo 3 secondi passa da sola alla domanda successiva (oppure tocca "Prossima"). Pensata per il telefono.
 - **Provale tutte**: tutte le domande, in ordine casuale e senza ripetizioni (le domande stampate due volte nel PDF compaiono una volta sola). Il browser ricorda quelle già fatte (in `localStorage`), quindi si può riprendere da dove si era rimasti. Alla fine si possono riprovare solo le sbagliate o ricominciare da capo.
-- **Riconosci il fungo**: una foto e tre nomi di specie, scegli quello giusto. Dopo la risposta mostra il nome, il nome comune e se la specie è commestibile, sospetta, tossica o mortale. Le specie sono quelle degli elenchi ufficiali 2a (velenose mortali), 2b (tossiche) e 2c (commestibili), le stesse della prova di riconoscimento all'esame. Il nome è quello dell'elenco ufficiale; se oggi la specie ha un altro nome, compare accanto.
+- **Riconosci il fungo**: una foto e tre nomi di specie, scegli quello giusto. Dopo la risposta mostra il nome, il nome comune e se la specie è commestibile, sospetta, tossica o velenosa (mortale). Le specie sono quelle degli elenchi ufficiali 2a (velenose mortali), 2b (tossiche) e 2c (commestibili), le stesse della prova di riconoscimento all'esame. Il nome è quello dell'elenco ufficiale; se oggi la specie ha un altro nome, compare accanto.
 - **Allenamento rapido (con foto)**: le domande ufficiali che riguardano una specie precisa, con la foto di quella specie.
-- **Galleria delle specie**: tutte le specie della prova di riconoscimento in ordine alfabetico, ognuna con foto, nome scientifico, nome comune e commestibilità. Tocca la foto per vedere le altre foto della stessa specie.
+- **Galleria delle specie**: tutte le specie della prova di riconoscimento in ordine alfabetico, ognuna con foto, nome scientifico, nome comune e commestibilità. In alto si possono mostrare solo le commestibili, le tossiche o le velenose. Tocca una foto per aprirla in grande insieme alle altre foto della stessa specie.
 
 ## Struttura
 

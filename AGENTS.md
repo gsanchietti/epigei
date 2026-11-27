@@ -42,7 +42,7 @@ node --check site/app.js
 - Exam rules come from the PDF. Keep them as constants at the top of `app.js`: 30 questions, 30 minutes, pass with at most 3 errors, unanswered = error.
 - Build DOM with the `el()` helper, which uses `textContent`. Don't use `innerHTML` with question data.
 - Never use `alert`/`confirm`. Use `confirmDialog(text, okLabel)`.
-- Always credit external content: every photo shows its author and source (`photo.author`, `photo.source`). The official photos have no web page, so there is no link. Keep the credit when changing the UI.
+- Always credit external content: every photo shows its author and source (`photo.author`, `photo.source`). The official photos have no web page, so there is no link. In the gallery, when every photo has the same source, it is shown once at the top and each caption keeps only the author. Keep the credit when changing the UI.
 - Use only the official exam photos. Don't add other photo sources without checking their terms with the owner.
 - Species names are the ones of the official lists; `current` holds today's name when it differs and is shown next to it.
 - Edibility in `species.tsv` follows the official list (2a = mortale, 2b = tossico, 2c = commestibile; the import script enforces it). For unlisted species: PDF answers, otherwise standard Italian classification. Treat changes to it as safety-relevant.
