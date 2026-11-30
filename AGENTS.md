@@ -15,7 +15,8 @@ All photos are the official exam photos for species recognition (lists Allegato 
 - `tools/extract_questions.py` — builds `site/questions.json` and `site/answers.json` from the PDF.
 - `tools/species.tsv` — hand-curated species list: official name and list (2a/2b/2c), current name, PDF section, common name, look-alikes, edibility. Also holds the species named in the PDF but not in the official lists (no photos); the app indexes them so a question about one of them gets no photo rather than the photo of another species.
 - `tools/photos.tsv` — one row per official photo file: species and author (the name stamped on the photo).
-- `tools/import_photos.py` — resizes the official photos into `site/photos/` and writes `site/species.json`. The originals are not in the repo: pass their folder as argument.
+- `tools/recognition.json` — hand-curated "how to recognize it" traits of every species with photos (cappello, imenoforo, gambo, anello, volva, sporata, carne, habitat, periodo), each with its sources and a `notes` field on conflicts between sources. A source is an https URL from a host listed in `SOURCE_NAMES` in `tools/import_photos.py`, `PDF:<question id>`, or `CURATORE` (checked by the site owner). Shown in the gallery drawer and after answering a photo question.
+- `tools/import_photos.py` — resizes the official photos into `site/photos/` and writes `site/species.json`, with the traits of `tools/recognition.json`. The originals are not in the repo: pass their folder as argument.
 - `.github/workflows/pages.yml` — deploys `site/` on every push to `main`.
 
 ## Commands
@@ -45,6 +46,7 @@ node --check site/app.js
 - Always credit external content: every photo shows its author and source (`photo.author`, `photo.source`). The official photos have no web page, so there is no link. In the gallery, when every photo has the same source, it is shown once at the end of the page and each caption keeps only the author. Keep the credit when changing the UI.
 - Use only the official exam photos. Don't add other photo sources without checking their terms with the owner.
 - Species names are the ones of the official lists; `current` holds today's name when it differs and is shown next to it.
+- Recognition traits: every trait needs a source. When sources disagree, the exam answer wins; write the conflict in `notes`. Better an empty trait than a guessed one. Treat anello, volva, sporata and gills of deadly species and their look-alikes as safety-relevant.
 - Edibility in `species.tsv` follows the official list (2a = mortale, 2b = tossico, 2c = commestibile; the import script enforces it). For unlisted species: PDF answers, otherwise standard Italian classification. Treat changes to it as safety-relevant.
 
 ## `questions.json` and `answers.json` format

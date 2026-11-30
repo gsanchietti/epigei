@@ -491,7 +491,17 @@ dialog.drawer::backdrop { background: rgba(0, 0, 0, 0.6); }
   background: #f3efe9;
   box-shadow: none;
 }
-.drawer-photo { position: relative; flex: 1; min-height: 0; overflow: hidden; background: #1d1a17; touch-action: none; }
+/* Phone: photo, credit and traits scroll together. Wide screen: traits beside the photo. */
+.drawer-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.drawer-main { display: flex; flex-direction: column; }
+.drawer-photo { position: relative; flex: none; height: 62vh; height: 62dvh; min-height: 260px; overflow: hidden; background: #1d1a17; touch-action: none; }
+.drawer-traits { padding: 14px 16px calc(20px + env(safe-area-inset-bottom)); border-top: 1px solid var(--border); }
+@media (min-width: 900px) {
+  .drawer-body { display: grid; grid-template-columns: minmax(0, 1fr) 380px; overflow: hidden; }
+  .drawer-main { min-height: 0; }
+  .drawer-photo { flex: 1; height: auto; min-height: 0; }
+  .drawer-traits { overflow-y: auto; overscroll-behavior: contain; border-top: 0; border-left: 1px solid var(--border); }
+}
 .drawer-photo img { display: block; width: 100%; height: 100%; object-fit: contain; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .drawer-photo img.zoom-anim { transition: transform 0.2s ease-out; }
 @media (prefers-reduced-motion: reduce) { .drawer-photo img.zoom-anim { transition: none; } }
@@ -512,7 +522,23 @@ dialog.drawer::backdrop { background: rgba(0, 0, 0, 0.6); }
 }
 .drawer-arrow.prev { left: 10px; }
 .drawer-arrow.next { right: 10px; }
-.drawer-foot { display: grid; gap: 8px; padding: 10px 16px calc(14px + env(safe-area-inset-bottom)); }
+.drawer-foot { display: grid; gap: 8px; padding: 10px 16px 14px; }
 .drawer-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem; color: var(--muted); }
 .drawer-count { font-weight: 700; color: #2b2420; font-variant-numeric: tabular-nums; }
 main[data-view="gallery"] .gallery-source { margin: 20px 0 0; }
+
+/* Recognition traits: in the gallery drawer and after answering a photo question */
+.traits h3 { font-size: 1.05rem; margin: 0 0 10px; padding: 0; }
+.traits dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 14px; margin: 0; }
+.traits dt { font-size: 0.85rem; font-weight: 700; color: var(--muted); padding-top: 1px; }
+.traits dd { margin: 0; line-height: 1.4; }
+.trait-refs { font-size: 0.75rem; color: var(--muted); }
+.trait-sources { display: grid; gap: 4px; margin-top: 14px; font-size: 0.8rem; color: var(--muted); }
+.trait-sources ol { margin: 0; padding-left: 1.6em; }
+.trait-sources a { color: var(--brand); overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .traits dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .traits dd { margin-bottom: 8px; }
+}
+.traits-toggle summary { display: flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--brand); cursor: pointer; }
+.traits-toggle .traits { padding-bottom: 4px; }

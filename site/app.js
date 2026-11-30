@@ -692,10 +692,54 @@ function photoFigure(photo) {
     el("figcaption", {}, "Foto: ", photo.author, " · ", photo.source));
 }
 
-function speciesReveal(sp) {
+// onOpen runs when the recognition traits are opened (to stop the auto-advance).
+function speciesReveal(sp, onOpen) {
   return el("div", { class: "reveal" },
     el("div", { class: "reveal-name" }, "Nella foto: ", el("em", {}, speciesName(sp)), sp.common ? ` · ${sp.common}` : ""),
-    el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null));
+    el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null),
+    sp.traits && sp.traits.length ? el("details", {
+      class: "traits-toggle",
+      ontoggle: (e) => { if (e.target.open && onOpen) onOpen(); },
+    }, el("summary", {}, "Come riconoscerlo"), traitsCard(sp, false)) : null);
+}
+
+/* ---------- recognition traits ---------- */
+
+const TRAIT_LABELS = {
+  cappello: "Cappello",
+  imenoforo: "Sotto il cappello",
+  gambo: "Gambo",
+  anello: "Anello",
+  volva: "Volva",
+  sporata: "Sporata",
+  carne: "Carne",
+  habitat: "Dove trovarlo",
+  periodo: "Periodo",
+};
+
+// How to recognize a species: one row per trait, each with its sources.
+// Numbers point to the web sources listed below the rows; exam questions and
+// the site owner's checks are named in place, since they have no web page.
+function traitsCard(sp, withTitle = true) {
+  const anyQuestion = sp.traits.some((t) => t.questions);
+  const anyOwner = sp.traits.some((t) => t.owner);
+  const refs = (t) => [
+    ...t.refs.map(String),
+    ...(t.questions || []).map((id) => `domanda ${id}`),
+    ...(t.owner ? ["curatore"] : []),
+  ].join(", ");
+  return el("section", { class: "traits" },
+    withTitle ? el("h3", {}, "Come riconoscerlo") : null,
+    el("dl", {}, sp.traits.flatMap((t) => [
+      el("dt", {}, TRAIT_LABELS[t.key] || t.key),
+      el("dd", {}, t.text, " ", el("span", { class: "trait-refs" }, `[${refs(t)}]`)),
+    ])),
+    el("div", { class: "trait-sources" },
+      el("span", {}, "Fonti:"),
+      el("ol", {}, sp.traitSources.map((s) =>
+        el("li", {}, el("a", { href: s.url, target: "_blank", rel: "noopener" }, s.name)))),
+      anyQuestion ? el("span", {}, "«domanda»: domande d'esame ufficiali (Allegato B).") : null,
+      anyOwner ? el("span", {}, "«curatore»: verificato dal curatore del sito.") : null));
 }
 
 function preload(item) {
@@ -744,7 +788,12 @@ function renderPractice(mode) {
         });
         feedback.className = "feedback " + (right ? "ok" : "ko");
         feedback.textContent = right ? "Giusto!" : `Sbagliato. La risposta corretta è la ${LETTERS[item.answer]}.`;
-        if (item.species && item.photo) revealSlot.replaceChildren(speciesReveal(item.species));
+        if (item.species && item.photo) {
+          revealSlot.replaceChildren(speciesReveal(item.species, () => {
+            stopTimer(); // reading the traits: no auto-advance
+            next.textContent = "Prossima →";
+          }));
+        }
         next.hidden = false;
         next.focus({ preventScroll: true });
         next.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -850,8 +899,9 @@ function galleryCard(sp, sharedSource) {
       edibilityBadge(sp)));
 }
 
-// Big bottom drawer with every photo of a species. The drawer covers the page
-// note with the source, so each photo here shows its full credit.
+// Big bottom drawer with every photo of a species and how to recognize it
+// (below the photo on phones, beside it on wide screens). The drawer covers the
+// page note with the source, so each photo here shows its full credit.
 function openDrawer(sp) {
   closeDrawer();
   let index = 0;
@@ -894,10 +944,13 @@ function openDrawer(sp) {
         sp.current ? el("div", { class: "gallery-current" }, "oggi ", el("em", {}, sp.current)) : null,
         sp.common ? el("div", { class: "gallery-common" }, sp.common) : null),
       el("button", { type: "button", class: "drawer-close", "aria-label": "Chiudi", onclick: () => dialog.close() }, "×")),
-    box,
-    el("div", { class: "drawer-foot" },
-      el("div", { class: "drawer-meta" }, several ? counter : null, credit),
-      el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null)));
+    el("div", { class: "drawer-body" },
+      el("div", { class: "drawer-main" },
+        box,
+        el("div", { class: "drawer-foot" },
+          el("div", { class: "drawer-meta" }, several ? counter : null, credit),
+          el("div", { class: "reveal-badge" }, edibilityBadge(sp), sp.note ? el("span", { class: "muted" }, sp.note) : null))),
+      sp.traits && sp.traits.length ? el("div", { class: "drawer-traits" }, traitsCard(sp)) : null));
   go(0);
   document.body.append(dialog);
   dialog.showModal();
@@ -1050,7 +1103,7 @@ function renderGallery() {
       count,
       modesMenu()),
     el("p", { class: "disclaimer" },
-      "Tocca una foto per ingrandirla e vedere le altre. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
+      "Tocca una foto per ingrandirla, vedere le altre e come riconoscere la specie. Foto e indicazioni di commestibilità servono solo per lo studio: non sostituiscono il controllo dell'ispettorato micologico."),
     el("div", { class: "gallery-filter", role: "group", "aria-label": "Mostra" }, buttons),
     el("div", { class: "gallery" }, cards.map(([, card]) => card)),
     sharedSource ? el("p", { class: "disclaimer gallery-source" }, `${sharedSource}, con gli autori indicati sotto ogni foto.`) : null,
