@@ -5331,11 +5331,10 @@
    },
    {
     "key": "anello",
-    "text": "No (a volte resti di cortina grigiastra)",
+    "text": "No",
     "refs": [
      3,
-     2,
-     1
+     2
     ]
    },
    {

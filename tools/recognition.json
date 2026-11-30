@@ -6070,11 +6070,10 @@
    ]
   },
   "anello": {
-   "text": "No (a volte resti di cortina grigiastra)",
+   "text": "No",
    "sources": [
     "https://www.first-nature.com/fungi/tricholoma-terreum.php",
-    "https://www.mycodb.fr/fiche.php?genre=Tricholoma&espece=terreum",
-    "https://it.wikipedia.org/wiki/Tricholoma_terreum"
+    "https://www.mycodb.fr/fiche.php?genre=Tricholoma&espece=terreum"
    ]
   },
   "volva": {
@@ -6114,7 +6113,7 @@
     "https://it.wikipedia.org/wiki/Tricholoma_terreum"
    ]
   },
-  "notes": "Edible (PDF Tr1), look-alike of toxic T. pardinum (PDF C8): T. pardinum is larger, has scaly cap, stout stem and mealy smell (it.wikipedia, en.wikipedia). Ring: it.wikipedia text says 'cortina quasi persistente di colore grigiastro', while its mycomorphbox, First Nature and MycoDB say no ring/no veil; written 'no'. Volva only from it.wikipedia mycomorphbox ('Velo: nudo'). Period only from it.wikipedia ('dal tardo autunno all'inverno', sometimes May-June); First Nature gives Aug-Oct for Britain."
+  "notes": "Edible (PDF Tr1), look-alike of toxic T. pardinum (PDF C8): T. pardinum is larger, has scaly cap, stout stem and mealy smell (it.wikipedia, en.wikipedia). Ring: it.wikipedia text says 'cortina quasi persistente di colore grigiastro', while its mycomorphbox, First Nature and MycoDB say no ring/no veil; written 'no'. Volva only from it.wikipedia mycomorphbox ('Velo: nudo'). Period only from it.wikipedia ('dal tardo autunno all'inverno', sometimes May-June); First Nature gives Aug-Oct for Britain. anello: owner says no ring; it.wikipedia mentions a nearly persistent cortina, so it is not cited for this trait."
  },
  "Xerocomus dryophilus": {
   "cappello": {
