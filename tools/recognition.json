@@ -176,7 +176,7 @@
    ]
   },
   "gambo": {
-   "text": "Biancastro, ingrossato alla base, con cordoni miceliari bianchi radicanti (rizoidi)",
+   "text": "Biancastro, con ife rizomorfe (cordoni miceliari) bianche al fondo del gambo",
    "sources": [
     "PDF:B77",
     "https://www.funghiitaliani.it/topic/62039-agaricus-bresadolanus-bohus-1969/",
@@ -204,7 +204,7 @@
    ]
   },
   "carne": {
-   "text": "Bianca, rosata nel cappello, giallo-arancio alla base del gambo; odore debole, lievemente fenolico",
+   "text": "Bianca, rosata nel cappello, una linea giallo-arancio sotto la superficie alla base del gambo; odore debole, lievemente fenolico",
    "sources": [
     "https://www.funghiitaliani.it/topic/62039-agaricus-bresadolanus-bohus-1969/",
     "https://www.mycodb.fr/fiche.php?genre=Agaricus&espece=bresadolanus"
@@ -228,7 +228,7 @@
  },
  "Agaricus campestris": {
   "cappello": {
-   "text": "3-10 cm, globoso poi convesso-piano, margine a lungo incurvato; bianco, liscio o fibrilloso",
+   "text": "3-10 cm, globoso poi convesso-piano, margine a lungo incurvato; bianco, sericeo-fibrilloso, a volte con piccole squame",
    "sources": [
     "https://www.first-nature.com/fungi/agaricus-campestris.php",
     "https://www.mycodb.fr/fiche.php?genre=Agaricus&espece=campestris",
@@ -301,7 +301,7 @@
  },
  "Agaricus crocodilinus": {
   "cappello": {
-   "text": "Grande, 10-25 cm e oltre; bianco poi giallastro, fibrilloso, si screpola in squame",
+   "text": "Grande, fino a 25 cm e oltre; bianco poi giallastro, fibrilloso, si screpola in squame",
    "sources": [
     "https://it.wikipedia.org/wiki/Agaricus_macrosporus",
     "https://en.wikipedia.org/wiki/Agaricus_macrosporus",
@@ -349,7 +349,7 @@
    ]
   },
   "carne": {
-   "text": "Bianca, soda; odore di mandorle amare o anice, di urina negli esemplari maturi",
+   "text": "Bianca, spessa; odore di mandorle amare o anice, di urina negli esemplari maturi",
    "sources": [
     "PDF:Ag5",
     "https://it.wikipedia.org/wiki/Agaricus_macrosporus",
@@ -425,7 +425,7 @@
    ]
   },
   "carne": {
-   "text": "Bianca, vira al giallo cromo, soprattutto alla base del gambo; forte odore di inchiostro o fenolo",
+   "text": "Bianca, vira al giallo cromo, soprattutto alla base del gambo; forte odore di inchiostro o fenolo (a volte debole: strofinare o tagliare la base del gambo)",
    "sources": [
     "PDF:B45",
     "https://it.wikipedia.org/wiki/Agaricus_xanthodermus",
@@ -638,7 +638,7 @@
    ]
   },
   "anello": {
-   "text": "Sì: bianco, membranoso, fragile, posto piuttosto in basso",
+   "text": "Sì: bianco, membranoso, fragile, a volte appena percettibile, posto piuttosto in basso",
    "sources": [
     "PDF:B58",
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-tossici/@@download/file",
@@ -711,12 +711,13 @@
    ]
   },
   "gambo": {
-   "text": "Bianco, con zebrature verdastre, base a bulbo",
+   "text": "Bianco, con zebrature verdastre o grigiastre, base a bulbo",
    "sources": [
     "PDF:B19",
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-mortali/@@download/file",
     "https://it.wikipedia.org/wiki/Amanita_phalloides",
-    "https://www.first-nature.com/fungi/amanita-phalloides.php"
+    "https://www.first-nature.com/fungi/amanita-phalloides.php",
+    "https://www.mycodb.fr/fiche.php?genre=Amanita&espece=phalloides"
    ]
   },
   "anello": {
@@ -933,7 +934,7 @@
  },
  "Amanita virosa": {
   "cappello": {
-   "text": "4-10 cm, conico-campanulato, spesso irregolare e umbonato, mai del tutto piano; bianco candido, orlo non striato",
+   "text": "4-10 cm, conico-campanulato, spesso irregolare e umbonato, raramente del tutto piano (resta un umbone); bianco candido, orlo non striato",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-mortali/@@download/file",
     "https://it.wikipedia.org/wiki/Amanita_virosa",
@@ -1156,7 +1157,7 @@
    ]
   },
   "periodo": {
-   "text": "Quasi tutto l'anno, soprattutto dall'autunno alla primavera",
+   "text": "Tutto l'anno (più frequente tra autunno e primavera)",
    "sources": [
     "https://en.wikipedia.org/wiki/Auricularia_auricula-judae",
     "https://www.first-nature.com/fungi/auricularia-auricula-judae.php",
@@ -1176,11 +1177,12 @@
    ]
   },
   "imenoforo": {
-   "text": "Tubuli e pori fitti, bianchi poi gialli e verde oliva; immutabili al tocco",
+   "text": "Tubuli e pori fitti, bianchi poi gialli e verde oliva; immutabili al tocco (al massimo lentamente vinosi)",
    "sources": [
     "PDF:Be3",
     "https://it.wikipedia.org/wiki/Boletus_aereus",
-    "https://www.monaconatureencyclopedia.com/boletus-aereus/"
+    "https://www.monaconatureencyclopedia.com/boletus-aereus/",
+    "https://www.first-nature.com/fungi/boletus-aereus.php"
    ]
   },
   "gambo": {
@@ -1532,9 +1534,10 @@
    ]
   },
   "periodo": {
-   "text": "Primavera-autunno",
+   "text": "Estate-autunno (talvolta da fine primavera)",
    "sources": [
-    "https://it.wikipedia.org/wiki/Butyriboletus_regius"
+    "https://it.wikipedia.org/wiki/Butyriboletus_regius",
+    "https://www.first-nature.com/fungi/butyriboletus-regius.php"
    ]
   },
   "notes": "Not in the 'edulis' group (PDF Be8: of the options only B. aereus is). Pore bruising: first-nature says European specimens do not blue; en.wikipedia says pores stain blue (North American description, Bessette); not stated in the card. it.wikipedia mycomorphbox 'Carne: virante' vs its text 'raramente virante'. Stem base colour: it.wikipedia says rarely carmine-red toward the cap, first-nature and en.wikipedia say reddish near the base. Period: it.wikipedia spring, summer and autumn; first-nature only autumn; single source for text. en.wikipedia also lists conifers (fir) as hosts (North American data)."
@@ -1609,12 +1612,13 @@
    ]
   },
   "periodo": {
-   "text": "Primavera (aprile-maggio, intorno a S. Giorgio, 23 aprile)",
+   "text": "Primavera (marzo-maggio, intorno a S. Giorgio, 23 aprile)",
    "sources": [
     "PDF:Ca1",
     "PDF:Ca2",
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-commestibili/@@download/file",
-    "https://it.wikipedia.org/wiki/Calocybe_gambosa"
+    "https://it.wikipedia.org/wiki/Calocybe_gambosa",
+    "https://en.wikipedia.org/wiki/Calocybe_gambosa"
    ]
   },
   "notes": "Alias Tricholoma georgii. Look-alikes: Entoloma sinuatum (PDF C3), Inosperma erubescens (it.wikipedia, first-nature: pink gills reddening). en.wikipedia says it appears from March in Italy. Cap size: it.wikipedia 5-10 cm; ER and en.wikipedia 5-15 cm."
@@ -1681,7 +1685,7 @@
    ]
   },
   "habitat": {
-   "text": "Boschi di latifoglie e conifere, terreni acidi (silicei), muschio; a gruppi",
+   "text": "A terra in boschi di latifoglie e conifere, terreni acidi (silicei), muschio; a gruppi (non a cespi su legno)",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-commestibili/@@download/file",
     "https://it.wikipedia.org/wiki/Cantharellus_cibarius",
@@ -1700,7 +1704,7 @@
  },
  "Cantharellus lutescens": {
   "cappello": {
-   "text": "1,5-6 cm, imbutiforme, cavo al centro; margine ondulato-lobato; bruno (giallo-bruno, rosso-bruno), fibrilloso",
+   "text": "1,5-6 cm, imbutiforme, cavo al centro; margine ondulato-lobato; bruno (giallo-bruno, rosso-bruno), fibrilloso (gambo e imenio giallo-arancio)",
    "sources": [
     "https://www.monaconatureencyclopedia.com/cantharellus-lutescens/",
     "https://it.wikipedia.org/wiki/Cantharellus_lutescens",
@@ -1819,7 +1823,7 @@
    ]
   },
   "carne": {
-   "text": "Bianca, molto fibrosa, tenace",
+   "text": "Bianca, molto fibrosa, tenace; odore variabile, talvolta farinoso: l'odore non basta a distinguerlo dal prugnolo",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-tossici/@@download/file",
     "https://it.wikipedia.org/wiki/Clitocybe_dealbata"
@@ -1875,7 +1879,7 @@
    ]
   },
   "anello": {
-   "text": "No; solo cortina giallastra fugace nei giovani",
+   "text": "No anello membranoso: cortina giallastra nei giovani, che può lasciare fibrille sul gambo",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-mortali/@@download/file",
     "https://www.first-nature.com/fungi/cortinarius-orellanus.php",
@@ -1910,7 +1914,7 @@
    ]
   },
   "habitat": {
-   "text": "Boschi di latifoglie (querce, faggio, carpino), più raro sotto conifere; terreni silicei",
+   "text": "Boschi di latifoglie (querce, faggio, carpino), più raro sotto conifere; spesso su terreni sabbiosi o silicei",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-mortali/@@download/file",
     "https://it.wikipedia.org/wiki/Cortinarius_orellanus",
@@ -2121,7 +2125,7 @@
    ]
   },
   "carne": {
-   "text": "Biancastra, immutabile; odore e sapore non caratteristici",
+   "text": "Biancastra, immutabile al taglio; odore e sapore non caratteristici",
    "sources": [
     "https://en.wikipedia.org/wiki/Cuphophyllus_pratensis",
     "https://www.first-nature.com/fungi/cuphophyllus-pratensis.php",
@@ -2237,7 +2241,7 @@
    ]
   },
   "imenoforo": {
-   "text": "Lamelle smarginate, abbastanza spaziate, gialline poi rosa-salmone per le spore",
+   "text": "Lamelle smarginate, gialline poi rosa-salmone per le spore",
    "sources": [
     "PDF:B47",
     "https://it.wikipedia.org/wiki/Entoloma_sinuatum",
@@ -2363,7 +2367,7 @@
    ]
   },
   "habitat": {
-   "text": "Su legno marcescente, soprattutto di conifere (ceppaie, tronchi), più raramente latifoglie; spesso cespitosa",
+   "text": "Su legno marcescente, soprattutto di conifere (ceppaie, tronchi), ma anche di latifoglie; spesso cespitosa",
    "sources": [
     "PDF:B63",
     "PDF:B43",
@@ -2428,7 +2432,7 @@
    ]
   },
   "carne": {
-   "text": "Biancastra, fragile, cerea; odore spermatico",
+   "text": "Biancastra, fragile, acquosa; odore spermatico",
    "sources": [
     "PDF:B44",
     "https://it.wikipedia.org/wiki/Gyromitra_esculenta"
@@ -2609,7 +2613,7 @@
    ]
   },
   "gambo": {
-   "text": "Bianco o crema, corto (più del diametro del cappello), spesso a clava",
+   "text": "Bianco o crema, corto (di solito più corto del diametro del cappello), spesso a clava",
    "sources": [
     "https://svampguiden.com/en/art/2015-vit-taggsvamp",
     "https://www.mycodb.fr/fiche.php?genre=Hydnum&espece=albidum"
@@ -2754,7 +2758,7 @@
    ]
   },
   "gambo": {
-   "text": "Slanciato, pieno, centrale; biancastro poi giallo-arancio",
+   "text": "Di solito slanciato e centrale, a volte tozzo; pieno; biancastro poi giallo-arancio",
    "sources": [
     "https://it.wikipedia.org/wiki/Hydnum_rufescens",
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-commestibili/@@download/file",
@@ -2995,7 +2999,7 @@
    ]
   },
   "carne": {
-   "text": "Gialla; sapore molto amaro",
+   "text": "Gialla; sapore amaro, di solito molto (intensità variabile)",
    "sources": [
     "PDF:B69",
     "https://it.wikipedia.org/wiki/Hypholoma_fasciculare",
@@ -3789,7 +3793,7 @@
    ]
   },
   "volva": {
-   "text": "No",
+   "text": "No (mortale anche senza volva)",
    "sources": [
     "https://en.wikipedia.org/wiki/Lepiota_brunneoincarnata"
    ]
@@ -3935,7 +3939,7 @@
    ]
   },
   "volva": {
-   "text": "No",
+   "text": "No (mortale anche senza volva)",
    "sources": [
     "https://en.wikipedia.org/wiki/Lepiota_helveola"
    ]
@@ -3962,7 +3966,7 @@
    ]
   },
   "periodo": {
-   "text": "Autunno",
+   "text": "Autunno (ritrovamento documentato a novembre)",
    "sources": [
     "https://www.funghiitaliani.it/topic/101643-lepiota-helveola-bres-1882/"
    ]
@@ -4001,7 +4005,7 @@
    ]
   },
   "volva": {
-   "text": "No",
+   "text": "No (mortale anche senza volva)",
    "sources": [
     "https://en.wikipedia.org/wiki/Lepiota_subincarnata"
    ]
@@ -4137,13 +4141,14 @@
    ]
   },
   "gambo": {
-   "text": "Alto 20-40 cm, slanciato, fibroso, cavo, bulboso alla base, con zebrature brune su fondo chiaro",
+   "text": "Alto 15-40 cm, slanciato, fibroso, cavo, bulboso alla base, con zebrature brune su fondo chiaro",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-commestibili/@@download/file",
     "https://it.wikipedia.org/wiki/Macrolepiota_procera",
     "https://www.first-nature.com/fungi/macrolepiota-procera.php",
     "https://www.iris.sssup.it/retrieve/dd9e0b31-bbed-709e-e053-3705fe0a83fd/178_vqr_Funghi.pdf",
-    "https://www.cittametropolitana.me.it/enoteca-provinciale/le-news/allegati/funghi-commestibili-ultimo-da-pubblicare-21-nov-2022-1.pdf"
+    "https://www.cittametropolitana.me.it/enoteca-provinciale/le-news/allegati/funghi-commestibili-ultimo-da-pubblicare-21-nov-2022-1.pdf",
+    "https://www.mycodb.fr/fiche.php?genre=Macrolepiota&espece=procera"
    ]
   },
   "anello": {
@@ -4265,7 +4270,7 @@
    ]
   },
   "habitat": {
-   "text": "Prati e sentieri erbosi, spesso in file o cerchi (cerchi delle streghe); saprofita",
+   "text": "Prati e sentieri erbosi, spesso in file o cerchi (cerchi delle streghe, non diagnostico); saprofita",
    "sources": [
     "PDF:Mo8",
     "PDF:Mo9",
@@ -4299,7 +4304,8 @@
     "PDF:Mg1",
     "PDF:Mg14",
     "https://it.wikipedia.org/wiki/Morchella_conica",
-    "https://www.first-nature.com/fungi/morchella-elata.php"
+    "https://www.first-nature.com/fungi/morchella-elata.php",
+    "https://www.first-nature.com/fungi/morchella-esculenta.php"
    ]
   },
   "gambo": {
@@ -4330,7 +4336,7 @@
    ]
   },
   "carne": {
-   "text": "Biancastra-grigiastra, ceracea, elastica, sottile; fungo internamente cavo",
+   "text": "Biancastra-grigiastra, ceracea, elastica; fungo internamente cavo",
    "sources": [
     "PDF:Mg7",
     "https://it.wikipedia.org/wiki/Morchella_conica"
@@ -4374,7 +4380,7 @@
    ]
   },
   "gambo": {
-   "text": "Biancastro o crema, cavo, liscio o finemente pruinoso, solcato verso la base",
+   "text": "Biancastro o crema, cavo, liscio o finemente pruinoso, solcato",
    "sources": [
     "PDF:Mg10",
     "https://it.wikipedia.org/wiki/Morchella_esculenta",
@@ -4402,7 +4408,7 @@
    ]
   },
   "carne": {
-   "text": "Biancastra, ceracea, sottile; fungo internamente cavo",
+   "text": "Biancastra, ceracea; fungo internamente cavo",
    "sources": [
     "PDF:Mg7",
     "https://it.wikipedia.org/wiki/Morchella_esculenta",
@@ -4480,7 +4486,8 @@
    "sources": [
     "PDF:B71",
     "https://www.first-nature.com/fungi/mycena-pura.php",
-    "https://www.mycodb.fr/fiche.php?genre=Mycena&espece=pura"
+    "https://www.mycodb.fr/fiche.php?genre=Mycena&espece=pura",
+    "https://it.wikipedia.org/wiki/Mycena_pura"
    ]
   },
   "habitat": {
@@ -4546,13 +4553,15 @@
    ]
   },
   "carne": {
-   "text": "Gialla-zafferano, tenace, fibrosa; odore non caratteristico",
+   "text": "Gialla-zafferano, tenace, fibrosa; odore variabile, non utile al riconoscimento",
    "sources": [
-    "https://it.wikipedia.org/wiki/Omphalotus_olearius"
+    "https://it.wikipedia.org/wiki/Omphalotus_olearius",
+    "https://www.first-nature.com/fungi/omphalotus-olearius.php",
+    "https://www.mycodb.fr/fiche.php?genre=Omphalotus&espece=olearius"
    ]
   },
   "habitat": {
-   "text": "Cespitoso su ceppaie, radici o alla base di latifoglie (olivo, querce); su legno, zone calde",
+   "text": "Cespitoso su ceppaie o alla base di latifoglie (soprattutto olivo); su legno, zone calde",
    "sources": [
     "https://it.wikipedia.org/wiki/Omphalotus_olearius",
     "https://www.first-nature.com/fungi/omphalotus-olearius.php",
@@ -4783,7 +4792,7 @@
  },
  "Rubroboletus lupinus": {
   "cappello": {
-   "text": "5-15 cm, convesso poi appianato; da biancastro-crema a rosa-rosso, vellutato",
+   "text": "5-15 cm, convesso poi appianato; da biancastro-crema a rosa-rosso, raramente giallo, vellutato",
    "sources": [
     "https://it.wikipedia.org/wiki/Rubroboletus_lupinus",
     "https://boletales.com/genera/boletus/b-lupinus/",
@@ -4801,7 +4810,7 @@
    ]
   },
   "gambo": {
-   "text": "Tozzo, panciuto, giallo; senza reticolo, con fini granulazioni o punteggiature; vira al blu",
+   "text": "Tozzo, spesso bulboso o clavato, giallo; senza reticolo, con fini granulazioni o punteggiature; vira al blu",
    "sources": [
     "PDF:B57",
     "https://it.wikipedia.org/wiki/Rubroboletus_lupinus",
@@ -4868,7 +4877,7 @@
    ]
   },
   "imenoforo": {
-   "text": "Tubuli gialli poi olivastri; pori piccoli, rossi (gialli da giovanissimo), al tocco virano al blu",
+   "text": "Tubuli gialli poi olivastri; pori piccoli, rossi (gialli da giovanissimo), al tocco virano al blu-verdastro",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-tossici/@@download/file",
     "https://it.wikipedia.org/wiki/Rubroboletus_satanas",
@@ -4877,7 +4886,7 @@
    ]
   },
   "gambo": {
-   "text": "Tozzo, molto ingrossato alla base; giallo in alto, rosso in basso, con fine reticolo rosso",
+   "text": "Tozzo, molto ingrossato alla base; giallo in alto, rosso in basso, con fine reticolo rosso (a volte giallo all'apice)",
    "sources": [
     "https://ambiente.regione.emilia-romagna.it/it/parchi-natura2000/sistema-regionale/funghi-sottobosco-tartufi/funghi-allegati/funghi-tossici/@@download/file",
     "https://it.wikipedia.org/wiki/Rubroboletus_satanas",
@@ -5178,10 +5187,11 @@
    ]
   },
   "volva": {
-   "text": "No",
+   "text": "No (da giovane simile ad A. phalloides: controllare base del gambo e anello)",
    "sources": [
     "PDF:RL3",
-    "https://it.wikipedia.org/wiki/Russula_heterophylla"
+    "https://it.wikipedia.org/wiki/Russula_heterophylla",
+    "https://en.wikipedia.org/wiki/Russula_heterophylla"
    ]
   },
   "sporata": {
@@ -5227,7 +5237,7 @@
    ]
   },
   "imenoforo": {
-   "text": "Lamelle bianche o crema, che ingialliscono dove toccate o ferite",
+   "text": "Lamelle bianche o crema, che ingialliscono (a volte lentamente o debolmente) dove toccate o ferite",
    "sources": [
     "PDF:B49",
     "https://www.mycodb.fr/fiche.php?genre=Russula&espece=luteotacta",
@@ -5336,7 +5346,7 @@
    ]
   },
   "carne": {
-   "text": "Bianca, soda, gessosa; odore fruttato di mela; sapore acre",
+   "text": "Bianca, soda, gessosa; odore fruttato di mela; sapore acre, a volte solo leggermente",
    "sources": [
     "https://it.wikipedia.org/wiki/Russula_torulosa",
     "https://mycocharentes.fr/pdf1/1909.pdf",
@@ -5638,7 +5648,7 @@
    ]
   },
   "sporata": {
-   "text": "Ocra, bruno-ocra",
+   "text": "Ocra",
    "sources": [
     "https://it.wikipedia.org/wiki/Suillus_luteus",
     "https://www.first-nature.com/fungi/suillus-luteus.php"
@@ -6052,7 +6062,7 @@
    ]
   },
   "imenoforo": {
-   "text": "Lamelle smarginate, poco fitte, biancastre poi grigie",
+   "text": "Lamelle smarginate, biancastre poi grigie",
    "sources": [
     "PDF:Tr2",
     "https://it.wikipedia.org/wiki/Tricholoma_terreum",
@@ -6183,7 +6193,6 @@
    "text": "4-15 cm, convesso poi spianato; asciutto, vellutato; giallo-olivastro o bruno-oliva, talvolta rossastro",
    "sources": [
     "https://www.ameronlus.it/ojs/index.php/rmr/article/view/80/73",
-    "https://it.wikipedia.org/wiki/Xerocomus_subtomentosus",
     "https://www.iris.sssup.it/retrieve/dd9e0b31-bbf6-709e-e053-3705fe0a83fd/224_vqr_Funghi.pdf",
     "https://www.mycodb.fr/fiche.php?genre=Xerocomus&espece=subtomentosus"
    ]
